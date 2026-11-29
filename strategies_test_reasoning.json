@@ -156,6 +156,8 @@
     "max_tokens": 2
   },
   "openrouter#deepseek/deepseek-r1-0528#deepinfra/fp4": null,
+  "openrouter#deepseek/deepseek-r1-0528#deepinfra/fp4/flex": null,
+  "openrouter#deepseek/deepseek-r1-0528#featherless/fp4": null,
   "openrouter#deepseek/deepseek-r1-0528#siliconflow/fp8": null,
   "openrouter#deepseek/deepseek-r1-0528#streamlake": {
     "max_tokens": 2
@@ -1843,6 +1845,9 @@
     "effort": "none"
   },
   "openrouter#nvidia/nemotron-3.5-super-vl#primeintellect/nvfp4": null,
+  "openrouter#nvidia/nemotron-3.5-super-vl#river": {
+    "effort": "none"
+  },
   "openrouter#nvidia/nemotron-3.5-super-vl#together": {
     "effort": "none"
   },
@@ -2672,6 +2677,9 @@
     "effort": "none"
   },
   "openrouter#qwen/qwen3.8-27b#reka/fp8": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen3.8-27b#river": {
     "effort": "none"
   },
   "openrouter#qwen/qwen3.8-27b#siliconflow/fp8": {
