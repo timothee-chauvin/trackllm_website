@@ -2827,6 +2827,9 @@
   "openrouter#tencent/hy4-flash#fireworks": {
     "effort": "none"
   },
+  "openrouter#tencent/hy4-flash#pearl-research/fp8": {
+    "effort": "none"
+  },
   "openrouter#tencent/hy4-flash#primalabs/fp8": {
     "effort": "none"
   },
