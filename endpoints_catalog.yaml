@@ -513,15 +513,6 @@ endpoints_catalog:
   supports_logprobs: false
   free: false
 - model: anthropic/claude-opus-4.8
-  provider: anthropic/fast
-  cost:
-  - 10.0
-  - 50.0
-  created: '2026-05-27T18:04:51+00:00'
-  supports_temperature: false
-  supports_logprobs: false
-  free: false
-- model: anthropic/claude-opus-4.8
   provider: azure/global
   cost:
   - 5.0
@@ -676,42 +667,6 @@ endpoints_catalog:
   free: false
 - model: anthropic/claude-sonnet-4.5
   provider: amazon-bedrock
-  cost:
-  - 3.0
-  - 15.0
-  created: '2025-09-29T16:01:16+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: anthropic/claude-sonnet-4.5
-  provider: anthropic
-  cost:
-  - 3.0
-  - 15.0
-  created: '2025-09-29T16:01:16+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: anthropic/claude-sonnet-4.5
-  provider: azure/global
-  cost:
-  - 3.0
-  - 15.0
-  created: '2025-09-29T16:01:16+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: anthropic/claude-sonnet-4.5
-  provider: claude-on-aws
-  cost:
-  - 3.0
-  - 15.0
-  created: '2025-09-29T16:01:16+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: anthropic/claude-sonnet-4.5
-  provider: google-vertex/global
   cost:
   - 3.0
   - 15.0
@@ -1206,15 +1161,6 @@ endpoints_catalog:
   supports_logprobs: false
   free: false
 - model: deepseek/deepseek-v4-flash
-  provider: fireworks
-  cost:
-  - 0.07
-  - 0.14
-  created: '2026-04-24T03:17:46+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
-- model: deepseek/deepseek-v4-flash
   provider: mancer/fp8
   cost:
   - 0.18
@@ -1280,8 +1226,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4-flash-0731
   provider: alibaba
   cost:
-  - 0.352
-  - 1.056
+  - 0.176
+  - 0.528
   created: '2026-07-31T06:21:48+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -1289,8 +1235,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4-flash-0731
   provider: alibaba/us-east-1
   cost:
-  - 0.374
-  - 1.122
+  - 0.187
+  - 0.561
   created: '2026-07-31T06:21:48+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -1614,7 +1560,7 @@ endpoints_catalog:
   provider: relace/fp4
   cost:
   - 0.888188
-  - 1.5069
+  - 1.5082
   created: '2026-04-24T03:17:59+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -1649,8 +1595,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4-pro-0813
   provider: alibaba
   cost:
-  - 1.122
-  - 3.366
+  - 0.5808
+  - 1.7424
   created: '2026-08-12T15:42:44+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -1658,8 +1604,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4-pro-0813
   provider: alibaba/us-east-1
   cost:
-  - 1.32
-  - 3.96
+  - 0.66
+  - 1.98
   created: '2026-08-12T15:42:44+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -1667,8 +1613,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4-pro-0813
   provider: baidu/fp8
   cost:
-  - 1.32
-  - 3.96
+  - 0.65868
+  - 1.97604
   created: '2026-08-12T15:42:44+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -1721,8 +1667,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4-pro-0813
   provider: deepseek
   cost:
-  - 1.32
-  - 3.96
+  - 0.66
+  - 1.98
   created: '2026-08-12T15:42:44+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -1785,7 +1731,7 @@ endpoints_catalog:
   provider: relace/fp4
   cost:
   - 0.0999
-  - 5.0
+  - 4.4
   created: '2026-08-12T15:42:44+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -1798,15 +1744,6 @@ endpoints_catalog:
   created: '2026-08-12T15:42:44+00:00'
   supports_temperature: true
   supports_logprobs: false
-  free: false
-- model: deepseek/deepseek-v4-pro-0813
-  provider: streamlake
-  cost:
-  - 0.66
-  - 1.98
-  created: '2026-08-12T15:42:44+00:00'
-  supports_temperature: true
-  supports_logprobs: true
   free: false
 - model: deepseek/deepseek-v4-pro-0813
   provider: together
@@ -1829,7 +1766,7 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4-pro-0813
   provider: wafer/mxfp4
   cost:
-  - 0.285
+  - 0.275
   - 4.3
   created: '2026-08-12T15:42:44+00:00'
   supports_temperature: true
@@ -1839,7 +1776,7 @@ endpoints_catalog:
   provider: wafer/us
   cost:
   - 0.111
-  - 4.44
+  - 4.3
   created: '2026-08-12T15:42:44+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -1847,8 +1784,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash
   provider: alibaba
   cost:
-  - 0.18
-  - 0.72
+  - 0.09
+  - 0.36
   created: '2026-09-10T06:21:25+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -1856,8 +1793,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash
   provider: baidu/fp8
   cost:
-  - 0.3
-  - 1.2
+  - 0.0507
+  - 0.2028
   created: '2026-09-10T06:21:25+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -1901,8 +1838,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash
   provider: crusoe/fp8
   cost:
-  - 0.1885
-  - 0.78
+  - 0.2117
+  - 0.876
   created: '2026-09-10T06:21:25+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -2043,15 +1980,6 @@ endpoints_catalog:
   supports_logprobs: false
   free: false
 - model: deepseek/deepseek-v4.1-flash
-  provider: nebius/fp8
-  cost:
-  - 0.24
-  - 0.96
-  created: '2026-09-10T06:21:25+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
-- model: deepseek/deepseek-v4.1-flash
   provider: novita/fp8
   cost:
   - 0.15
@@ -2059,15 +1987,6 @@ endpoints_catalog:
   created: '2026-09-10T06:21:25+00:00'
   supports_temperature: true
   supports_logprobs: true
-  free: false
-- model: deepseek/deepseek-v4.1-flash
-  provider: open-inference/fp4
-  cost:
-  - 0.06
-  - 0.6
-  created: '2026-09-10T06:21:25+00:00'
-  supports_temperature: true
-  supports_logprobs: false
   free: false
 - model: deepseek/deepseek-v4.1-flash
   provider: parasail/fast
@@ -2124,15 +2043,6 @@ endpoints_catalog:
   supports_logprobs: false
   free: false
 - model: deepseek/deepseek-v4.1-flash
-  provider: streamlake/fp8
-  cost:
-  - 0.147
-  - 0.588
-  created: '2026-09-10T06:21:25+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
-- model: deepseek/deepseek-v4.1-flash
   provider: together
   cost:
   - 0.3
@@ -2180,8 +2090,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash-1017
   provider: alibaba
   cost:
-  - 0.18
-  - 0.72
+  - 0.09
+  - 0.36
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -2252,8 +2162,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash-1017
   provider: crusoe/fp8
   cost:
-  - 0.1885
-  - 0.78
+  - 0.2117
+  - 0.876
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -2279,8 +2189,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash-1017
   provider: deepseek
   cost:
-  - 0.3
-  - 1.2
+  - 0.15
+  - 0.6
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -2293,6 +2203,15 @@ endpoints_catalog:
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: true
+  free: false
+- model: deepseek/deepseek-v4.1-flash-1017
+  provider: doubleword/fp8
+  cost:
+  - 0.15
+  - 0.6
+  created: '2026-10-17T08:27:04+00:00'
+  supports_temperature: true
+  supports_logprobs: false
   free: false
 - model: deepseek/deepseek-v4.1-flash-1017
   provider: featherless/fp8
@@ -2351,8 +2270,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash-1017
   provider: inceptron/fp4
   cost:
-  - 0.1
-  - 0.6
+  - 0.3
+  - 1.0
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -2361,7 +2280,7 @@ endpoints_catalog:
   provider: inference-net/fp8
   cost:
   - 0.08
-  - 0.666
+  - 0.635
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -2370,7 +2289,7 @@ endpoints_catalog:
   provider: inference-net/us
   cost:
   - 0.08
-  - 0.666
+  - 0.635
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -2459,8 +2378,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash-1017
   provider: nebius/fp4
   cost:
-  - 0.18
-  - 0.72
+  - 0.3
+  - 1.2
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -2475,15 +2394,6 @@ endpoints_catalog:
   supports_logprobs: true
   free: false
 - model: deepseek/deepseek-v4.1-flash-1017
-  provider: open-inference/fp4
-  cost:
-  - 0.048
-  - 0.6
-  created: '2026-10-17T08:27:04+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: deepseek/deepseek-v4.1-flash-1017
   provider: parasail/fp8
   cost:
   - 0.3
@@ -2495,8 +2405,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash-1017
   provider: pareto-inference/fp8
   cost:
-  - 0.15
-  - 0.6
+  - 0.075
+  - 0.3
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -2520,9 +2430,9 @@ endpoints_catalog:
   supports_logprobs: true
   free: false
 - model: deepseek/deepseek-v4.1-flash-1017
-  provider: pearl-research/fp8
+  provider: pearl-research/fp4
   cost:
-  - 0.05
+  - 0.06
   - 0.3
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
@@ -2576,8 +2486,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash-1017
   provider: sail-research/fp4
   cost:
-  - 0.04
-  - 0.1
+  - 0.02
+  - 0.2
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -2585,8 +2495,8 @@ endpoints_catalog:
 - model: deepseek/deepseek-v4.1-flash-1017
   provider: sail-research/fp4/us
   cost:
-  - 0.04
-  - 0.1
+  - 0.02
+  - 0.2
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -2650,15 +2560,6 @@ endpoints_catalog:
   cost:
   - 0.3
   - 1.2
-  created: '2026-10-17T08:27:04+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: deepseek/deepseek-v4.1-flash-1017
-  provider: venice/ultrafast
-  cost:
-  - 1.5
-  - 6.0
   created: '2026-10-17T08:27:04+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -2753,33 +2654,6 @@ endpoints_catalog:
   supports_temperature: true
   supports_logprobs: true
   free: false
-- model: google/gemini-2.5-flash
-  provider: google-ai-studio
-  cost:
-  - 0.3
-  - 2.5
-  created: '2025-06-17T15:01:28+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-2.5-flash
-  provider: google-ai-studio/flex
-  cost:
-  - 0.15
-  - 1.25
-  created: '2025-06-17T15:01:28+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-2.5-flash
-  provider: google-ai-studio/priority
-  cost:
-  - 0.54
-  - 4.5
-  created: '2025-06-17T15:01:28+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
 - model: google/gemini-2.5-flash-image
   provider: google-vertex/global
   cost:
@@ -2813,60 +2687,6 @@ endpoints_catalog:
   - 0.18
   - 0.72
   created: '2025-07-22T16:04:36+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-2.5-pro
-  provider: google-ai-studio
-  cost:
-  - 1.25
-  - 10.0
-  created: '2025-06-17T14:12:24+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-2.5-pro
-  provider: google-ai-studio/flex
-  cost:
-  - 0.625
-  - 5.0
-  created: '2025-06-17T14:12:24+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-2.5-pro
-  provider: google-ai-studio/priority
-  cost:
-  - 2.25
-  - 18.0
-  created: '2025-06-17T14:12:24+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-2.5-pro-preview
-  provider: google-ai-studio
-  cost:
-  - 1.25
-  - 10.0
-  created: '2025-06-05T15:27:37+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-2.5-pro-preview
-  provider: google-ai-studio/flex
-  cost:
-  - 0.625
-  - 5.0
-  created: '2025-06-05T15:27:37+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-2.5-pro-preview
-  provider: google-ai-studio/priority
-  cost:
-  - 2.25
-  - 18.0
-  created: '2025-06-05T15:27:37+00:00'
   supports_temperature: true
   supports_logprobs: false
   free: false
@@ -3494,8 +3314,8 @@ endpoints_catalog:
 - model: google/gemini-4-argon
   provider: google-ai-studio
   cost:
-  - 2.0
-  - 10.0
+  - 4.0
+  - 20.0
   created: '2026-10-13T16:04:37+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -3503,24 +3323,6 @@ endpoints_catalog:
 - model: google/gemini-4-argon
   provider: google-ai-studio/flex
   cost:
-  - 1.0
-  - 5.0
-  created: '2026-10-13T16:04:37+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-4-argon
-  provider: google-ai-studio/priority
-  cost:
-  - 3.6
-  - 18.0
-  created: '2026-10-13T16:04:37+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-4-argon
-  provider: google-vertex/global
-  cost:
   - 2.0
   - 10.0
   created: '2026-10-13T16:04:37+00:00'
@@ -3528,10 +3330,28 @@ endpoints_catalog:
   supports_logprobs: false
   free: false
 - model: google/gemini-4-argon
+  provider: google-ai-studio/priority
+  cost:
+  - 7.2
+  - 36.0
+  created: '2026-10-13T16:04:37+00:00'
+  supports_temperature: true
+  supports_logprobs: false
+  free: false
+- model: google/gemini-4-argon
+  provider: google-vertex/global
+  cost:
+  - 4.0
+  - 20.0
+  created: '2026-10-13T16:04:37+00:00'
+  supports_temperature: true
+  supports_logprobs: false
+  free: false
+- model: google/gemini-4-argon
   provider: google-vertex/global/priority
   cost:
-  - 3.6
-  - 18.0
+  - 7.2
+  - 36.0
   created: '2026-10-13T16:04:37+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -3539,8 +3359,8 @@ endpoints_catalog:
 - model: google/gemini-4-argon:batch
   provider: google-vertex/global
   cost:
-  - 1.0
-  - 5.0
+  - 2.0
+  - 10.0
   created: '2026-10-13T16:04:37+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -3548,8 +3368,8 @@ endpoints_catalog:
 - model: google/gemini-4-carbon
   provider: google-ai-studio
   cost:
-  - 2.0
-  - 10.0
+  - 4.0
+  - 20.0
   created: '2026-11-10T16:07:51+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -3557,24 +3377,6 @@ endpoints_catalog:
 - model: google/gemini-4-carbon
   provider: google-ai-studio/flex
   cost:
-  - 1.0
-  - 5.0
-  created: '2026-11-10T16:07:51+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-4-carbon
-  provider: google-ai-studio/priority
-  cost:
-  - 3.6
-  - 18.0
-  created: '2026-11-10T16:07:51+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: google/gemini-4-carbon
-  provider: google-vertex/global
-  cost:
   - 2.0
   - 10.0
   created: '2026-11-10T16:07:51+00:00'
@@ -3582,10 +3384,28 @@ endpoints_catalog:
   supports_logprobs: false
   free: false
 - model: google/gemini-4-carbon
+  provider: google-ai-studio/priority
+  cost:
+  - 7.2
+  - 36.0
+  created: '2026-11-10T16:07:51+00:00'
+  supports_temperature: true
+  supports_logprobs: false
+  free: false
+- model: google/gemini-4-carbon
+  provider: google-vertex/global
+  cost:
+  - 4.0
+  - 20.0
+  created: '2026-11-10T16:07:51+00:00'
+  supports_temperature: true
+  supports_logprobs: false
+  free: false
+- model: google/gemini-4-carbon
   provider: google-vertex/global/priority
   cost:
-  - 3.6
-  - 18.0
+  - 7.2
+  - 36.0
   created: '2026-11-10T16:07:51+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -3593,8 +3413,8 @@ endpoints_catalog:
 - model: google/gemini-4-carbon:batch
   provider: google-vertex/global
   cost:
-  - 1.0
-  - 5.0
+  - 2.0
+  - 10.0
   created: '2026-11-10T16:07:51+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -3935,8 +3755,8 @@ endpoints_catalog:
 - model: google/gemma-4-26b-a4b-it
   provider: io-net/fp8
   cost:
-  - 0.067
-  - 0.29
+  - 0.06164
+  - 0.2668
   created: '2026-04-03T14:53:09+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -3945,7 +3765,7 @@ endpoints_catalog:
   provider: makora
   cost:
   - 0.09
-  - 0.28
+  - 0.27
   created: '2026-04-03T14:53:09+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -3971,8 +3791,8 @@ endpoints_catalog:
 - model: google/gemma-4-26b-a4b-it
   provider: primeintellect/bf16
   cost:
-  - 0.1
-  - 0.36
+  - 0.09
+  - 0.322
   created: '2026-04-03T14:53:09+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -4131,6 +3951,15 @@ endpoints_catalog:
   supports_logprobs: true
   free: false
 - model: google/gemma-4-31b-it
+  provider: open-inference/bf16
+  cost:
+  - 0.1
+  - 0.34
+  created: '2026-04-02T16:48:06+00:00'
+  supports_temperature: true
+  supports_logprobs: false
+  free: false
+- model: google/gemma-4-31b-it
   provider: parasail/fp8
   cost:
   - 0.15
@@ -4273,6 +4102,15 @@ endpoints_catalog:
   created: '2026-10-02T14:07:04+00:00'
   supports_temperature: true
   supports_logprobs: true
+  free: false
+- model: inclusionai/ling-3.2-air
+  provider: featherless/fp8
+  cost:
+  - 0.5
+  - 1.0
+  created: '2026-11-25T06:52:40+00:00'
+  supports_temperature: true
+  supports_logprobs: false
   free: false
 - model: inclusionai/ling-3.2-flash
   provider: antdigital/fp8
@@ -5150,8 +4988,8 @@ endpoints_catalog:
 - model: mistralai/mistral-nemo
   provider: io-net/fp8
   cost:
-  - 0.01656
-  - 0.0216
+  - 0.01748
+  - 0.0228
   created: '2024-07-19T00:00:00+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -5345,24 +5183,6 @@ endpoints_catalog:
   supports_temperature: true
   supports_logprobs: false
   free: false
-- model: moondream/moondream3-preview
-  provider: primeintellect/fp8
-  cost:
-  - 0.3
-  - 2.5
-  created: '2026-10-15T22:13:05+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: moondream/moondream3.1-9b-a2b
-  provider: primeintellect/fp8
-  cost:
-  - 0.3
-  - 2.5
-  created: '2026-10-15T22:12:53+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
 - model: moonshotai/kimi-k2-0905
   provider: novita/fp8
   cost:
@@ -5456,8 +5276,8 @@ endpoints_catalog:
 - model: moonshotai/kimi-k2.6
   provider: inceptron/int4
   cost:
-  - 0.6045
-  - 3.384
+  - 0.6474
+  - 3.15
   created: '2026-04-20T15:36:42+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -5488,15 +5308,6 @@ endpoints_catalog:
   created: '2026-04-20T15:36:42+00:00'
   supports_temperature: true
   supports_logprobs: false
-  free: false
-- model: moonshotai/kimi-k2.6
-  provider: streamlake/fp8
-  cost:
-  - 0.5985
-  - 2.52
-  created: '2026-04-20T15:36:42+00:00'
-  supports_temperature: true
-  supports_logprobs: true
   free: false
 - model: moonshotai/kimi-k2.6
   provider: venice/int4
@@ -5560,15 +5371,6 @@ endpoints_catalog:
   created: '2026-06-12T12:12:41+00:00'
   supports_temperature: true
   supports_logprobs: false
-  free: false
-- model: moonshotai/kimi-k2.7-code
-  provider: streamlake
-  cost:
-  - 0.7125
-  - 3.0
-  created: '2026-06-12T12:12:41+00:00'
-  supports_temperature: false
-  supports_logprobs: true
   free: false
 - model: moonshotai/kimi-k3
   provider: alibaba
@@ -5760,6 +5562,15 @@ endpoints_catalog:
   supports_logprobs: true
   free: false
 - model: moonshotai/kimi-k3
+  provider: pareto-alpha/us
+  cost:
+  - 1.0
+  - 11.25
+  created: '2026-07-16T15:30:58+00:00'
+  supports_temperature: true
+  supports_logprobs: true
+  free: false
+- model: moonshotai/kimi-k3
   provider: relace/fp4
   cost:
   - 0.1453
@@ -5897,8 +5708,8 @@ endpoints_catalog:
 - model: moonshotai/kimi-k3.1-pro
   provider: doubleword/mxfp4
   cost:
-  - 2.0
-  - 10.0
+  - 1.34
+  - 6.7
   created: '2026-10-23T17:56:28+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -5960,8 +5771,8 @@ endpoints_catalog:
 - model: moonshotai/kimi-k3.1-pro
   provider: io-net/fp4
   cost:
-  - 2.28
-  - 11.4
+  - 2.064
+  - 10.32
   created: '2026-10-23T17:56:28+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -6005,14 +5816,32 @@ endpoints_catalog:
 - model: moonshotai/kimi-k3.1-pro
   provider: morph/fp8
   cost:
-  - 1.375
-  - 9.0
+  - 1.306
+  - 8.55
   created: '2026-10-23T17:56:28+00:00'
   supports_temperature: true
   supports_logprobs: true
   free: false
 - model: moonshotai/kimi-k3.1-pro
   provider: nebius/fp4
+  cost:
+  - 2.0
+  - 10.0
+  created: '2026-10-23T17:56:28+00:00'
+  supports_temperature: true
+  supports_logprobs: true
+  free: false
+- model: moonshotai/kimi-k3.1-pro
+  provider: nex-agi/fast
+  cost:
+  - 4.0
+  - 20.0
+  created: '2026-10-23T17:56:28+00:00'
+  supports_temperature: true
+  supports_logprobs: true
+  free: false
+- model: moonshotai/kimi-k3.1-pro
+  provider: nex-agi/mxfp4
   cost:
   - 2.0
   - 10.0
@@ -6191,33 +6020,6 @@ endpoints_catalog:
   supports_temperature: true
   supports_logprobs: true
   free: false
-- model: nex-agi/nex-n2.5-mini
-  provider: nex-agi/bf16
-  cost:
-  - 0.025
-  - 0.1
-  created: '2026-09-08T17:54:21+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
-- model: nex-agi/nex-n2.5-pro
-  provider: nex-agi/fp8
-  cost:
-  - 0.075
-  - 0.25
-  created: '2026-09-08T17:54:10+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
-- model: nex-agi/nex-n2.6
-  provider: nex-agi/fp8
-  cost:
-  - 0.12
-  - 0.4
-  created: '2026-11-10T03:46:19+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
 - model: nousresearch/hermes-4-405b
   provider: nebius/fp8
   cost:
@@ -6392,8 +6194,8 @@ endpoints_catalog:
 - model: nvidia/nemotron-3.5-lightning
   provider: modelrun/fp4
   cost:
-  - 0.07
-  - 0.2
+  - 0.05
+  - 0.16
   created: '2026-08-11T12:52:31+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -6464,8 +6266,8 @@ endpoints_catalog:
 - model: nvidia/nemotron-3.5-super-vl
   provider: io-net/nvfp4
   cost:
-  - 0.14
-  - 0.44
+  - 0.18
+  - 0.49
   created: '2026-10-15T15:04:22+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -6701,15 +6503,6 @@ endpoints_catalog:
   - 10.0
   - 10.0
   created: '2025-10-14T13:19:46+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
-- model: openai/gpt-5-image-mini
-  provider: openai
-  cost:
-  - 2.5
-  - 2.0
-  created: '2025-10-16T14:23:03+00:00'
   supports_temperature: true
   supports_logprobs: true
   free: false
@@ -7202,8 +6995,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol
   provider: amazon-bedrock/global
   cost:
-  - 4.0
-  - 20.0
+  - 5.0
+  - 30.0
   created: '2026-07-09T09:54:10+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7211,8 +7004,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol
   provider: azure
   cost:
-  - 4.0
-  - 20.0
+  - 5.0
+  - 30.0
   created: '2026-07-09T09:54:10+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7220,8 +7013,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol
   provider: openai
   cost:
-  - 4.0
-  - 20.0
+  - 5.0
+  - 30.0
   created: '2026-07-09T09:54:10+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7229,8 +7022,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol
   provider: openai/fast
   cost:
-  - 8.0
-  - 40.0
+  - 10.0
+  - 60.0
   created: '2026-07-09T09:54:10+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7238,8 +7031,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol
   provider: openai/flex
   cost:
-  - 2.0
-  - 10.0
+  - 2.5
+  - 15.0
   created: '2026-07-09T09:54:10+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7247,8 +7040,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol-pro
   provider: azure
   cost:
-  - 4.0
-  - 20.0
+  - 5.0
+  - 30.0
   created: '2026-07-09T09:54:14+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7256,8 +7049,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol-pro
   provider: openai
   cost:
-  - 4.0
-  - 20.0
+  - 5.0
+  - 30.0
   created: '2026-07-09T09:54:14+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7265,8 +7058,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol-pro
   provider: openai/fast
   cost:
-  - 8.0
-  - 40.0
+  - 10.0
+  - 60.0
   created: '2026-07-09T09:54:14+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7274,8 +7067,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol-pro
   provider: openai/flex
   cost:
-  - 2.0
-  - 10.0
+  - 2.5
+  - 15.0
   created: '2026-07-09T09:54:14+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7283,8 +7076,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol-pro:batch
   provider: openai
   cost:
-  - 2.0
-  - 10.0
+  - 2.5
+  - 15.0
   created: '2026-07-09T09:54:14+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -7292,8 +7085,8 @@ endpoints_catalog:
 - model: openai/gpt-5.6-sol:batch
   provider: openai
   cost:
-  - 2.0
-  - 10.0
+  - 2.5
+  - 15.0
   created: '2026-07-09T09:54:10+00:00'
   supports_temperature: false
   supports_logprobs: false
@@ -8273,8 +8066,8 @@ endpoints_catalog:
 - model: openai/gpt-oss-120b
   provider: groq
   cost:
-  - 0.15
-  - 0.6
+  - 0.33
+  - 0.71
   created: '2025-08-05T17:17:11+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -8327,8 +8120,8 @@ endpoints_catalog:
 - model: openai/gpt-oss-120b
   provider: primeintellect/fp4
   cost:
-  - 0.304
-  - 0.651
+  - 0.35
+  - 0.75
   created: '2025-08-05T17:17:11+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -8444,8 +8237,8 @@ endpoints_catalog:
 - model: openai/gpt-oss-20b
   provider: groq
   cost:
-  - 0.075
-  - 0.3
+  - 0.17
+  - 0.36
   created: '2025-08-05T17:17:09+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -8462,8 +8255,8 @@ endpoints_catalog:
 - model: openai/gpt-oss-20b
   provider: primeintellect/fp4
   cost:
-  - 0.17
-  - 0.255
+  - 0.18
+  - 0.27
   created: '2025-08-05T17:17:09+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -8498,8 +8291,8 @@ endpoints_catalog:
 - model: openai/gpt-oss-safeguard-20b
   provider: groq
   cost:
-  - 0.075
-  - 0.3
+  - 0.17
+  - 0.36
   created: '2025-10-29T15:47:16+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -8696,8 +8489,8 @@ endpoints_catalog:
 - model: qwen/qwen3-14b
   provider: nextbit/int4
   cost:
-  - 0.1
-  - 0.22
+  - 0.17
+  - 0.34
   created: '2025-04-28T21:41:18+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -9434,8 +9227,8 @@ endpoints_catalog:
 - model: qwen/qwen3.6-35b-a3b
   provider: primeintellect/flex
   cost:
-  - 0.06
-  - 0.45
+  - 0.054
+  - 0.402
   created: '2026-04-27T03:24:15+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -9443,8 +9236,8 @@ endpoints_catalog:
 - model: qwen/qwen3.6-35b-a3b
   provider: primeintellect/fp8
   cost:
-  - 0.109
-  - 0.815
+  - 0.12
+  - 0.9
   created: '2026-04-27T03:24:15+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -9713,8 +9506,8 @@ endpoints_catalog:
 - model: qwen/qwen3.8-27b
   provider: primeintellect/flex
   cost:
-  - 0.052
-  - 1.697
+  - 0.049
+  - 1.581
   created: '2026-08-14T15:55:10+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -10026,15 +9819,6 @@ endpoints_catalog:
   supports_logprobs: false
   free: false
 - model: sao10k/l3-lunaris-8b
-  provider: deepinfra/turbo
-  cost:
-  - 0.04
-  - 0.05
-  created: '2024-08-13T00:00:00+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: sao10k/l3-lunaris-8b
   provider: parasail/bf16
   cost:
   - 0.04
@@ -10043,26 +9827,8 @@ endpoints_catalog:
   supports_temperature: true
   supports_logprobs: true
   free: false
-- model: sao10k/l3.1-euryale-70b
-  provider: deepinfra/fp8
-  cost:
-  - 0.85
-  - 0.85
-  created: '2024-08-28T00:00:00+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: sao10k/l3.1-euryale-70b
-  provider: deepinfra/fp8/flex
-  cost:
-  - 0.68
-  - 0.68
-  created: '2024-08-28T00:00:00+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
 - model: scaledown/extract
-  provider: scaledown
+  provider: scaledown/us
   cost:
   - 0.04
   - 0.0
@@ -10071,7 +9837,7 @@ endpoints_catalog:
   supports_logprobs: false
   free: false
 - model: scaledown/summarize
-  provider: scaledown
+  provider: scaledown/us
   cost:
   - 0.04
   - 0.0
@@ -10079,12 +9845,30 @@ endpoints_catalog:
   supports_temperature: false
   supports_logprobs: false
   free: false
+- model: scaledown/toolcall:free
+  provider: scaledown/us
+  cost:
+  - 0.0
+  - 0.0
+  created: '2026-12-01T14:04:25+00:00'
+  supports_temperature: false
+  supports_logprobs: false
+  free: true
 - model: stepfun/step-3.7-flash
   provider: stepfun/fp8
   cost:
   - 0.2
   - 1.15
   created: '2026-05-28T16:17:49+00:00'
+  supports_temperature: true
+  supports_logprobs: true
+  free: false
+- model: stepfun/step-5
+  provider: stepfun/fp8
+  cost:
+  - 1.0
+  - 2.7
+  created: '2026-11-30T06:15:25+00:00'
   supports_temperature: true
   supports_logprobs: true
   free: false
@@ -10096,15 +9880,6 @@ endpoints_catalog:
   created: '2026-10-08T12:34:09+00:00'
   supports_temperature: true
   supports_logprobs: false
-  free: false
-- model: stepfun/step-5-preview
-  provider: stepfun/fp8
-  cost:
-  - 1.0
-  - 2.7
-  created: '2026-10-08T12:34:09+00:00'
-  supports_temperature: true
-  supports_logprobs: true
   free: false
 - model: tencent/hy-mt2-1.8b
   provider: tencent/fp8
@@ -10136,8 +9911,8 @@ endpoints_catalog:
 - model: tencent/hy3
   provider: tencent/fp8
   cost:
-  - 0.132
-  - 0.528
+  - 0.0825
+  - 0.33
   created: '2026-07-06T13:20:48+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -10199,8 +9974,8 @@ endpoints_catalog:
 - model: tencent/hy4-flash
   provider: tencent/fp8
   cost:
-  - 0.035
-  - 0.1405
+  - 0.07
+  - 0.281
   created: '2026-11-16T14:18:26+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -10217,17 +9992,8 @@ endpoints_catalog:
 - model: tencent/hy4-preview
   provider: tencent/fp8
   cost:
-  - 0.834
-  - 2.501
-  created: '2026-08-28T06:09:35+00:00'
-  supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: tencent/hy4-preview
-  provider: venice/fp4
-  cost:
-  - 1.0425
-  - 3.12625
+  - 0.7506
+  - 2.2509
   created: '2026-08-28T06:09:35+00:00'
   supports_temperature: true
   supports_logprobs: false
@@ -10307,8 +10073,8 @@ endpoints_catalog:
 - model: thinkingmachines/inkling-2-mini
   provider: io-net/nvfp4
   cost:
-  - 0.08
-  - 0.35
+  - 0.12
+  - 0.45
   created: '2026-11-21T02:19:45+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -10343,8 +10109,8 @@ endpoints_catalog:
 - model: thinkingmachines/inkling-2-small
   provider: cloudflare
   cost:
-  - 0.3
-  - 1.0
+  - 0.15
+  - 0.5
   created: '2026-11-09T22:04:07+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -10357,6 +10123,15 @@ endpoints_catalog:
   created: '2026-11-09T22:04:07+00:00'
   supports_temperature: true
   supports_logprobs: false
+  free: false
+- model: thinkingmachines/inkling-2-small
+  provider: fireworks
+  cost:
+  - 0.3
+  - 1.0
+  created: '2026-11-09T22:04:07+00:00'
+  supports_temperature: true
+  supports_logprobs: true
   free: false
 - model: thinkingmachines/inkling-2-small
   provider: modal/nvfp4
@@ -11268,24 +11043,6 @@ endpoints_catalog:
   supports_logprobs: false
   free: false
 - model: z-ai/glm-5.2
-  provider: mistral/eu
-  cost:
-  - 1.54
-  - 4.84
-  created: '2026-06-16T17:45:30+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
-- model: z-ai/glm-5.2
-  provider: mistral/zdr
-  cost:
-  - 1.4
-  - 4.4
-  created: '2026-06-16T17:45:30+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
-- model: z-ai/glm-5.2
   provider: nebius/fp4
   cost:
   - 1.4
@@ -11301,7 +11058,7 @@ endpoints_catalog:
   - 2.42
   created: '2026-06-16T17:45:30+00:00'
   supports_temperature: true
-  supports_logprobs: false
+  supports_logprobs: true
   free: false
 - model: z-ai/glm-5.2
   provider: parasail/fp4
@@ -11370,7 +11127,7 @@ endpoints_catalog:
   provider: wafer/us
   cost:
   - 0.007
-  - 6.8
+  - 5.8
   created: '2026-06-16T17:45:30+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -11595,7 +11352,7 @@ endpoints_catalog:
   provider: inceptron/fp4
   cost:
   - 1.0
-  - 3.4
+  - 3.525
   created: '2026-08-18T20:57:35+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -11684,8 +11441,8 @@ endpoints_catalog:
 - model: z-ai/glm-5.3
   provider: novita/fp8
   cost:
-  - 0.63
-  - 1.98
+  - 0.77
+  - 2.42
   created: '2026-08-18T20:57:35+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -11704,6 +11461,15 @@ endpoints_catalog:
   cost:
   - 1.4
   - 4.4
+  created: '2026-08-18T20:57:35+00:00'
+  supports_temperature: true
+  supports_logprobs: true
+  free: false
+- model: z-ai/glm-5.3
+  provider: pearl-research/fp4
+  cost:
+  - 0.5
+  - 1.5
   created: '2026-08-18T20:57:35+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -11855,8 +11621,8 @@ endpoints_catalog:
 - model: z-ai/glm-5.3-flash
   provider: cohere/nvfp4
   cost:
-  - 0.105
-  - 0.34
+  - 0.075
+  - 0.2
   created: '2026-08-26T13:59:01+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -11945,8 +11711,8 @@ endpoints_catalog:
 - model: z-ai/glm-5.3-flash
   provider: inceptron/fp8
   cost:
-  - 0.14
-  - 0.3
+  - 0.16
+  - 0.6
   created: '2026-08-26T13:59:01+00:00'
   supports_temperature: true
   supports_logprobs: true
@@ -12030,16 +11796,7 @@ endpoints_catalog:
   - 0.28
   created: '2026-08-26T13:59:01+00:00'
   supports_temperature: true
-  supports_logprobs: false
-  free: false
-- model: z-ai/glm-5.3-flash
-  provider: open-inference/fp4
-  cost:
-  - 0.04
-  - 0.4
-  created: '2026-08-26T13:59:01+00:00'
-  supports_temperature: true
-  supports_logprobs: false
+  supports_logprobs: true
   free: false
 - model: z-ai/glm-5.3-flash
   provider: parasail/fast
@@ -12136,15 +11893,6 @@ endpoints_catalog:
   cost:
   - 0.0885
   - 0.295
-  created: '2026-08-26T13:59:01+00:00'
-  supports_temperature: true
-  supports_logprobs: true
-  free: false
-- model: z-ai/glm-5.3-flash
-  provider: tenstorrent/fp8
-  cost:
-  - 0.075
-  - 0.25
   created: '2026-08-26T13:59:01+00:00'
   supports_temperature: true
   supports_logprobs: true

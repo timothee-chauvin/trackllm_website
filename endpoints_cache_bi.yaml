@@ -675,6 +675,12 @@ too_expensive:
   - 15.0
 - api: openrouter
   model: moonshotai/kimi-k3
+  provider: pareto-alpha/us
+  cost:
+  - 1.0
+  - 11.25
+- api: openrouter
+  model: moonshotai/kimi-k3
   provider: river
   cost:
   - 3.0
@@ -871,6 +877,12 @@ too_expensive:
   cost:
   - 2.5
   - 2.0
+- api: openrouter
+  model: openai/gpt-oss-20b
+  provider: siliconflow/fp8
+  cost:
+  - 0.04
+  - 0.18
 - api: openrouter
   model: qwen/qwen3-32b
   provider: siliconflow/fp8
@@ -2427,8 +2439,20 @@ bad_temperature:
   - 0.04
   - 0.0
 - api: openrouter
+  model: scaledown/extract
+  provider: scaledown/us
+  cost:
+  - 0.04
+  - 0.0
+- api: openrouter
   model: scaledown/summarize
   provider: scaledown
+  cost:
+  - 0.04
+  - 0.0
+- api: openrouter
+  model: scaledown/summarize
+  provider: scaledown/us
   cost:
   - 0.04
   - 0.0
@@ -3650,6 +3674,14 @@ unprobeable:
   reason: batch
   detail: null
 failure_streaks:
+  openrouter#moonshotai/kimi-k3.1-pro#nex-agi/fast:
+    count: 1
+    last_error: 'plain: 400 {"message":"Provider returned error","code":400,"metadata":{"raw":"{\"error\":{\"message\":\"invalid
+      top_p: only 0.95 is allowed for this model\",\"type\":\"invalid_request_error\",\"param\...'
+  openrouter#moonshotai/kimi-k3.1-pro#nex-agi/mxfp4:
+    count: 1
+    last_error: 'plain: 400 {"message":"Provider returned error","code":400,"metadata":{"raw":"{\"error\":{\"message\":\"invalid
+      top_p: only 0.95 is allowed for this model\",\"type\":\"invalid_request_error\",\"param\...'
   openrouter#openai/gpt-oss-120b#fireworks:
     count: 1
     last_error: 'plain: 404 {"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model
