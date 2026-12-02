@@ -8,6 +8,10 @@
   "openrouter#aion-labs/aion-3.5#aion-labs": null,
   "openrouter#aion-labs/aion-3.5-mini#aion-labs": null,
   "openrouter#aion-labs/aion-rp-llama-3.1-8b#aion-labs": null,
+  "openrouter#amazon/ergo-1.0#io-net/fp4": null,
+  "openrouter#amazon/ergo-1.0#morph/fp4": null,
+  "openrouter#amazon/ergo-1.0#pareto-inference/mxfp4": null,
+  "openrouter#amazon/ergo-1.0#reka": null,
   "openrouter#amazon/nova-2-lite-v1#amazon-bedrock": null,
   "openrouter#amazon/nova-2-lite-v1#amazon-bedrock/eu-west-1": null,
   "openrouter#amazon/nova-lite-v1#amazon-bedrock": null,
@@ -853,6 +857,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017#wafer/us": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017:tee#near-ai": {
+    "effort": "none"
+  },
   "openrouter#elorian/glimpse#together": {
     "effort": "none"
   },
@@ -1166,6 +1173,7 @@
   "openrouter#google/gemma-4-31b-it#deepinfra/ultra": null,
   "openrouter#google/gemma-4-31b-it#dekallm": null,
   "openrouter#google/gemma-4-31b-it#friendli": null,
+  "openrouter#google/gemma-4-31b-it#friendli/zdr": null,
   "openrouter#google/gemma-4-31b-it#io-net": null,
   "openrouter#google/gemma-4-31b-it#kt": null,
   "openrouter#google/gemma-4-31b-it#modal": null,
@@ -3250,6 +3258,9 @@
     "effort": "none"
   },
   "openrouter#z-ai/glm-5.2#friendli": null,
+  "openrouter#z-ai/glm-5.2#friendli/zdr": {
+    "effort": "none"
+  },
   "openrouter#z-ai/glm-5.2#gmicloud/fp8": null,
   "openrouter#z-ai/glm-5.2#inceptron/fp4": null,
   "openrouter#z-ai/glm-5.2#inference-net": {
@@ -3362,6 +3373,7 @@
   "openrouter#z-ai/glm-5.3#fireworks/flex": null,
   "openrouter#z-ai/glm-5.3#fireworks/spot": null,
   "openrouter#z-ai/glm-5.3#friendli": null,
+  "openrouter#z-ai/glm-5.3#friendli/zdr": null,
   "openrouter#z-ai/glm-5.3#gmicloud/fp8": null,
   "openrouter#z-ai/glm-5.3#inceptron/fp4": null,
   "openrouter#z-ai/glm-5.3#inference-net": null,
@@ -3433,6 +3445,7 @@
   "openrouter#z-ai/glm-5.3-flash#fireworks/flex": null,
   "openrouter#z-ai/glm-5.3-flash#fireworks/us": null,
   "openrouter#z-ai/glm-5.3-flash#friendli": null,
+  "openrouter#z-ai/glm-5.3-flash#friendli/zdr": null,
   "openrouter#z-ai/glm-5.3-flash#gmicloud/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#inceptron/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#inference-net/fp4": null,
@@ -3484,10 +3497,18 @@
     "skip": "hidden reasoning"
   },
   "openrouter#z-ai/glm-5.3-flash#z-ai/fp8": null,
+  "openrouter#z-ai/glm-5.3-flash:tee#near-ai/fp8": null,
   "openrouter#z-ai/glm-5.3-flashx#z-ai/fp8": null,
   "openrouter#z-ai/glm-5.3-flashx-legal#z-ai/fp8": null,
   "openrouter#z-ai/glm-5.3-prime#alibaba": {
     "max_tokens": 1
   },
+  "openrouter#z-ai/glm-5.4#baseten/fp8": null,
+  "openrouter#z-ai/glm-5.4#crusoe/fp8": null,
+  "openrouter#z-ai/glm-5.4#friendli/zdr": null,
+  "openrouter#z-ai/glm-5.4#inferact-vllm/mxfp8": null,
+  "openrouter#z-ai/glm-5.4#modal": null,
+  "openrouter#z-ai/glm-5.4#primeintellect": null,
+  "openrouter#z-ai/glm-5.4#z-ai/fp8": null,
   "openrouter#z-ai/glm-5v-turbo#z-ai/fp8": null
 }
