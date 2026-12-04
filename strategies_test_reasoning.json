@@ -586,6 +586,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash#parasail/fp8": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash#pearl-research/fp4": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash#phala": {
     "effort": "none"
   },
@@ -657,6 +660,9 @@
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#baseten": null,
   "openrouter#deepseek/deepseek-v4.1-flash-1017#baseten/fast": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#chutes/fp8": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#cloudflare": {
@@ -749,6 +755,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017#modal": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#modal/fast": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#modelrun/fp4": {
     "effort": "none"
   },
@@ -783,6 +792,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai/us": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai/us/fast": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai/us/flex": {
@@ -2799,6 +2811,9 @@
   "openrouter#stepfun/step-3.7-flash#novita/fp8": null,
   "openrouter#stepfun/step-3.7-flash#stepfun/fp8": null,
   "openrouter#stepfun/step-5#stepfun/fp8": null,
+  "openrouter#stepfun/step-5#together": {
+    "skip": "hidden reasoning"
+  },
   "openrouter#stepfun/step-5-preview#deepinfra/fp8": null,
   "openrouter#stepfun/step-5-preview#featherless/fp4": null,
   "openrouter#stepfun/step-5-preview#featherless/fp8": null,
@@ -2833,6 +2848,9 @@
   "openrouter#tencent/hy4#deepinfra/fp4": {
     "effort": "none"
   },
+  "openrouter#tencent/hy4#deepinfra/fp8": {
+    "effort": "none"
+  },
   "openrouter#tencent/hy4#tencent/fp4": {
     "effort": "none"
   },
@@ -2840,6 +2858,9 @@
     "effort": "none"
   },
   "openrouter#tencent/hy4-flash#deepinfra/fp4": {
+    "effort": "none"
+  },
+  "openrouter#tencent/hy4-flash#deepinfra/fp8": {
     "effort": "none"
   },
   "openrouter#tencent/hy4-flash#fireworks": {
@@ -3506,6 +3527,7 @@
   "openrouter#z-ai/glm-5.4#baseten/fp8": null,
   "openrouter#z-ai/glm-5.4#crusoe/fp8": null,
   "openrouter#z-ai/glm-5.4#friendli/zdr": null,
+  "openrouter#z-ai/glm-5.4#inferact-vllm": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm/mxfp8": null,
   "openrouter#z-ai/glm-5.4#modal": null,
   "openrouter#z-ai/glm-5.4#primeintellect": null,
