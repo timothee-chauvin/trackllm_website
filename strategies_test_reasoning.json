@@ -8,10 +8,13 @@
   "openrouter#aion-labs/aion-3.5#aion-labs": null,
   "openrouter#aion-labs/aion-3.5-mini#aion-labs": null,
   "openrouter#aion-labs/aion-rp-llama-3.1-8b#aion-labs": null,
+  "openrouter#amazon/ergo-1.0#akashml/fp4": null,
   "openrouter#amazon/ergo-1.0#io-net/fp4": null,
   "openrouter#amazon/ergo-1.0#morph/fp4": null,
   "openrouter#amazon/ergo-1.0#pareto-inference/mxfp4": null,
+  "openrouter#amazon/ergo-1.0#primalabs": null,
   "openrouter#amazon/ergo-1.0#reka": null,
+  "openrouter#amazon/ergo-1.0#relace/mxfp4": null,
   "openrouter#amazon/nova-2-lite-v1#amazon-bedrock": null,
   "openrouter#amazon/nova-2-lite-v1#amazon-bedrock/eu-west-1": null,
   "openrouter#amazon/nova-lite-v1#amazon-bedrock": null,
@@ -207,6 +210,9 @@
   "openrouter#deepseek/deepseek-v4-flash#azure/us": null,
   "openrouter#deepseek/deepseek-v4-flash#baidu/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash#cloudflare": null,
+  "openrouter#deepseek/deepseek-v4-flash#cohere/fp8": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4-flash#coreweave/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash#crusoe/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash#deepinfra/fp4": null,
@@ -2748,6 +2754,33 @@
     "effort": "none"
   },
   "openrouter#qwen/qwen3.8-omni-flash#alibaba": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#akashml/fp8": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#alibaba": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#featherless/bf16": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#makora/fp4": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#morph/fp8": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#primeintellect/fast": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#primeintellect/flex": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#primeintellect/fp8": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#venice/fp8": {
     "effort": "none"
   },
   "openrouter#qwen/qwen4-max#alibaba": {

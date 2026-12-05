@@ -139,6 +139,12 @@ liars:
   - 0.005
   - 0.022
 - api: openrouter
+  model: qwen/qwen3-14b
+  provider: deepinfra/fp8
+  cost:
+  - 0.12
+  - 0.24
+- api: openrouter
   model: qwen/qwen3-next-80b-a3b-instruct
   provider: deepinfra/fp8
   cost:
@@ -663,6 +669,12 @@ too_expensive:
   - 22.5
 - api: openrouter
   model: moonshotai/kimi-k3
+  provider: fireworks/spot
+  cost:
+  - 2.1
+  - 10.5
+- api: openrouter
+  model: moonshotai/kimi-k3
   provider: fireworks/us
   cost:
   - 4.5
@@ -829,6 +841,12 @@ too_expensive:
   cost:
   - 1.4
   - 7.0
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
+  provider: particle-ai/mxfp4
+  cost:
+  - 1.8
+  - 9.0
 - api: openrouter
   model: moonshotai/kimi-k3.1-pro
   provider: primalabs/mxfp4
@@ -3226,6 +3244,16 @@ unprobeable:
     ''top_p''=1.0 is not supported for k...'
 - api: openrouter
   model: moonshotai/kimi-k3.1-pro
+  provider: baseten/fp8
+  cost:
+  - 2.0
+  - 10.0
+  reason: flaky
+  detail: 'plain: 400 {"message":"Provider returned error","code":400,"metadata":{"raw":"{\"message\":\"Cannot
+    override enforced sampling params: {''top_p'': 1.0}. Locked values for this model:
+    {''top_p'': 0.95}\",\...'
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
   provider: fireworks
   cost:
   - 2.0
@@ -3752,25 +3780,20 @@ unprobeable:
   reason: batch
   detail: null
 failure_streaks:
-  openrouter#moonshotai/kimi-k3.1-pro#baseten/fp8:
-    count: 2
-    last_error: 'plain: 400 {"message":"Provider returned error","code":400,"metadata":{"raw":"{\n\t\"error\":
-      {\n\t\t\"code\": \"400\",\n\t\t\"message\": \"Cannot override enforced sampling
-      params: {''top_p'': 1.0}. Lo...'
   openrouter#openai/gpt-oss-120b#fireworks:
     count: 1
     last_error: 'plain: 404 {"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model
       not found, inaccessible, and/or not deployed\",\"param\":\"model\",\"code\":\"NOT_FOUND\",...'
   openrouter#stepfun/step-5#together:
-    count: 1
+    count: 2
     last_error: 'cached: hidden reasoning'
   openrouter#z-ai/glm-5.3#sail-research/fp8:
-    count: 1
+    count: 2
     last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use your own limits: https:/...'
   openrouter#z-ai/glm-5.3#sail-research/us:
-    count: 1
+    count: 2
     last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use your own limits: https:/...'
