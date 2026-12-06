@@ -3668,6 +3668,14 @@ unprobeable:
   reason: batch
   detail: null
 - api: openrouter
+  model: stepfun/step-5
+  provider: together
+  cost:
+  - 1.0
+  - 2.7
+  reason: flaky
+  detail: 'cached: hidden reasoning'
+- api: openrouter
   model: tencent/hy-mt2-30b-a3b
   provider: tencent/fp8
   cost:
@@ -3715,6 +3723,26 @@ unprobeable:
   - 0.989
   reason: batch
   detail: null
+- api: openrouter
+  model: z-ai/glm-5.3
+  provider: sail-research/fp8
+  cost:
+  - 1.05
+  - 4.2
+  reason: flaky
+  detail: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3
+    is temporarily rate-limited upstream. Please retry shortly, or add your own provider
+    key to use your own limits: https:/...'
+- api: openrouter
+  model: z-ai/glm-5.3
+  provider: sail-research/us
+  cost:
+  - 0.75
+  - 3.0
+  reason: flaky
+  detail: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3
+    is temporarily rate-limited upstream. Please retry shortly, or add your own provider
+    key to use your own limits: https:/...'
 - api: openrouter
   model: z-ai/glm-5.3-flash
   provider: wafer/us
@@ -3784,16 +3812,8 @@ failure_streaks:
     count: 1
     last_error: 'plain: 404 {"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model
       not found, inaccessible, and/or not deployed\",\"param\":\"model\",\"code\":\"NOT_FOUND\",...'
-  openrouter#stepfun/step-5#together:
-    count: 2
-    last_error: 'cached: hidden reasoning'
-  openrouter#z-ai/glm-5.3#sail-research/fp8:
-    count: 2
-    last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3
+  openrouter#thinkingmachines/inkling-2-mini#relace/fp4:
+    count: 1
+    last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"thinkingmachines/inkling-2-mini
       is temporarily rate-limited upstream. Please retry shortly, or add your own
-      provider key to use your own limits: https:/...'
-  openrouter#z-ai/glm-5.3#sail-research/us:
-    count: 2
-    last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3
-      is temporarily rate-limited upstream. Please retry shortly, or add your own
-      provider key to use your own limits: https:/...'
+      provider key to use your ...'
