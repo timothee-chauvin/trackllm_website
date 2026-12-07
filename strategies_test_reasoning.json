@@ -690,6 +690,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017#crusoe/fp8": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#crusoe/fp8/fast": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#decart/fp4": {
     "effort": "none"
   },
@@ -1157,6 +1160,7 @@
   },
   "openrouter#google/gemma-3n-e4b-it#together": null,
   "openrouter#google/gemma-4-26b-a4b-it#akashml/fp4": null,
+  "openrouter#google/gemma-4-26b-a4b-it#chutes/fp4": null,
   "openrouter#google/gemma-4-26b-a4b-it#cloudflare": null,
   "openrouter#google/gemma-4-26b-a4b-it#coreweave/bf16": null,
   "openrouter#google/gemma-4-26b-a4b-it#darkbloom": null,
@@ -2770,6 +2774,9 @@
   "openrouter#qwen/qwen4-35b-a3b#alibaba": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen4-35b-a3b#chutes/fp4": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen4-35b-a3b#featherless/bf16": {
     "effort": "none"
   },
@@ -3571,12 +3578,14 @@
   "openrouter#z-ai/glm-5.3-prime#alibaba": {
     "max_tokens": 1
   },
+  "openrouter#z-ai/glm-5.4#alibaba": null,
   "openrouter#z-ai/glm-5.4#baseten/fp8": null,
   "openrouter#z-ai/glm-5.4#crusoe/fp8": null,
   "openrouter#z-ai/glm-5.4#friendli/zdr": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm/mxfp8": null,
   "openrouter#z-ai/glm-5.4#modal": null,
+  "openrouter#z-ai/glm-5.4#nebius/fp8": null,
   "openrouter#z-ai/glm-5.4#primeintellect": null,
   "openrouter#z-ai/glm-5.4#z-ai/fp8": null,
   "openrouter#z-ai/glm-5v-turbo#z-ai/fp8": null
