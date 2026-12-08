@@ -380,6 +380,12 @@ too_expensive:
   - 3.6
   - 21.6
 - api: openrouter
+  model: google/gemini-3.1-pro-preview-customtools
+  provider: google-ai-studio
+  cost:
+  - 2.0
+  - 12.0
+- api: openrouter
   model: google/gemini-4-argon
   provider: google-ai-studio
   cost:
@@ -2675,6 +2681,14 @@ unprobeable:
     reasons (an endpoint may have matched multip...'
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017:batch
+  provider: ambient/fp4
+  cost:
+  - 0.045
+  - 0.25
+  reason: batch
+  detail: null
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1017:batch
   provider: morph/fp8
   cost:
   - 0.036
@@ -2785,6 +2799,14 @@ unprobeable:
   - 3.0
   reason: flaky
   detail: 'cached: hidden reasoning'
+- api: openrouter
+  model: google/gemini-3.1-flash-lite-image:batch
+  provider: google-ai-studio
+  cost:
+  - 0.125
+  - 0.75
+  reason: batch
+  detail: null
 - api: openrouter
   model: google/gemini-3.1-flash-lite-preview
   provider: google-ai-studio/flex
@@ -3031,6 +3053,14 @@ unprobeable:
   cost:
   - 1.5
   - 7.5
+  reason: batch
+  detail: null
+- api: openrouter
+  model: google/gemini-nano-banana-2.1:batch
+  provider: google-ai-studio
+  cost:
+  - 0.75
+  - 3.75
   reason: batch
   detail: null
 - api: openrouter
@@ -3814,6 +3844,11 @@ unprobeable:
   reason: batch
   detail: null
 failure_streaks:
+  openrouter#moonshotai/kimi-k3.1-pro#particle-ai/mxfp4/fast:
+    count: 1
+    last_error: 'plain: 429 {"message":"Provider returned error","code":429,"metadata":{"raw":"moonshotai/kimi-k3.1-pro
+      is temporarily rate-limited upstream. Please retry shortly, or add your own
+      provider key to use y...'
   openrouter#openai/gpt-oss-120b#fireworks:
     count: 1
     last_error: 'plain: 404 {"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model
@@ -3821,9 +3856,3 @@ failure_streaks:
   openrouter#thinkingmachines/inkling-2-mini#relace/fp4:
     count: 2
     last_error: Timeout after 15.0s
-  openrouter#z-ai/glm-5.4#alibaba:
-    count: 1
-    last_error: could not fetch generation cost
-  openrouter#z-ai/glm-5.4#nebius/fp8:
-    count: 1
-    last_error: could not fetch generation cost
