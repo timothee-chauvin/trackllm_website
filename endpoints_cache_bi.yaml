@@ -243,6 +243,12 @@ too_expensive:
   - 2.65
 - api: openrouter
   model: amazon/ergo-1.0
+  provider: doubleword/mxfp4
+  cost:
+  - 0.9
+  - 2.7
+- api: openrouter
+  model: amazon/ergo-1.0
   provider: featherless/mxfp4
   cost:
   - 1.0
@@ -859,6 +865,12 @@ too_expensive:
   cost:
   - 1.8
   - 9.0
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
+  provider: particle-ai/mxfp4/fast
+  cost:
+  - 3.24
+  - 16.2
 - api: openrouter
   model: moonshotai/kimi-k3.1-pro
   provider: primalabs/mxfp4
@@ -1598,6 +1610,12 @@ bad_temperature:
   cost:
   - 1.35
   - 6.75
+- api: openrouter
+  model: google/gemini-nano-banana-3
+  provider: google-vertex/global
+  cost:
+  - 1.5
+  - 7.5
 - api: openrouter
   model: moonshotai/kimi-k2.7-code
   provider: moonshotai
@@ -3844,11 +3862,11 @@ unprobeable:
   reason: batch
   detail: null
 failure_streaks:
-  openrouter#moonshotai/kimi-k3.1-pro#particle-ai/mxfp4/fast:
+  openrouter#google/gemini-nano-banana-3#google-ai-studio:
     count: 1
-    last_error: 'plain: 429 {"message":"Provider returned error","code":429,"metadata":{"raw":"moonshotai/kimi-k3.1-pro
-      is temporarily rate-limited upstream. Please retry shortly, or add your own
-      provider key to use y...'
+    last_error: 'plain: 400 {"message":"Provider returned error","code":400,"metadata":{"raw":"{\n  \"error\":
+      {\n    \"code\": 400,\n    \"message\": \"max_output_tokens is not supported
+      for this model.\",\n    \"sta...'
   openrouter#openai/gpt-oss-120b#fireworks:
     count: 1
     last_error: 'plain: 404 {"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model

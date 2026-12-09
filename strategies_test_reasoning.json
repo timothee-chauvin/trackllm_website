@@ -13,9 +13,11 @@
   "openrouter#amazon/ergo-1.0#morph/fp4": null,
   "openrouter#amazon/ergo-1.0#pareto-inference/mxfp4": null,
   "openrouter#amazon/ergo-1.0#primalabs": null,
+  "openrouter#amazon/ergo-1.0#primalabs/mxfp4": null,
   "openrouter#amazon/ergo-1.0#reka": null,
   "openrouter#amazon/ergo-1.0#relace/mxfp4": null,
   "openrouter#amazon/ergo-1.0#wafer/mxfp4": null,
+  "openrouter#amazon/ergo-1.0:tee#chutes/mxfp4": null,
   "openrouter#amazon/nova-2-lite-v1#amazon-bedrock": null,
   "openrouter#amazon/nova-2-lite-v1#amazon-bedrock/eu-west-1": null,
   "openrouter#amazon/nova-lite-v1#amazon-bedrock": null,
@@ -1223,6 +1225,7 @@
   "openrouter#google/gemma-4-31b-it#venice/bf16": null,
   "openrouter#google/gemma-4-31b-it#venice/fp4": null,
   "openrouter#google/gemma-4-31b-it#wandb/bf16": null,
+  "openrouter#google/gemma-4-31b-it:tee#chutes/fp4": null,
   "openrouter#gryphe/mythomax-l2-13b#deepinfra/fp16": null,
   "openrouter#gryphe/mythomax-l2-13b#mancer/fp8": null,
   "openrouter#gryphe/mythomax-l2-13b#nextbit/int4": null,
@@ -2502,6 +2505,9 @@
   "openrouter#qwen/qwen3.5-27b#phala": null,
   "openrouter#qwen/qwen3.5-27b#reka": null,
   "openrouter#qwen/qwen3.5-27b#siliconflow/fp8": null,
+  "openrouter#qwen/qwen3.5-27b:tee#chutes/fp8": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen3.5-35b-a3b#akashml/fp8": null,
   "openrouter#qwen/qwen3.5-35b-a3b#alibaba": null,
   "openrouter#qwen/qwen3.5-35b-a3b#alibaba/fp8": null,
@@ -2585,6 +2591,9 @@
   "openrouter#qwen/qwen3.6-27b#siliconflow/fp8": null,
   "openrouter#qwen/qwen3.6-27b#venice/fp8": null,
   "openrouter#qwen/qwen3.6-27b#wandb/fp8": null,
+  "openrouter#qwen/qwen3.6-27b:tee#chutes/fp8": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen3.6-35b-a3b#akashml/fp8": null,
   "openrouter#qwen/qwen3.6-35b-a3b#ambient/fp8": {
     "effort": "none"
@@ -2759,6 +2768,9 @@
   "openrouter#qwen/qwen3.8-27b#wafer/fp8": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen3.8-27b:tee#chutes/fp8": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen3.8-flash#alibaba": {
     "effort": "none"
   },
@@ -2783,6 +2795,7 @@
   "openrouter#qwen/qwen4-35b-a3b#chutes/fp4": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen4-35b-a3b#darkbloom/int4": null,
   "openrouter#qwen/qwen4-35b-a3b#featherless/bf16": {
     "effort": "none"
   },
@@ -3471,6 +3484,7 @@
   "openrouter#z-ai/glm-5.3#fireworks/fast": null,
   "openrouter#z-ai/glm-5.3#fireworks/flex": null,
   "openrouter#z-ai/glm-5.3#fireworks/spot": null,
+  "openrouter#z-ai/glm-5.3#fireworks/spot/flex": null,
   "openrouter#z-ai/glm-5.3#friendli": null,
   "openrouter#z-ai/glm-5.3#friendli/zdr": null,
   "openrouter#z-ai/glm-5.3#gmicloud/fp8": null,
@@ -3554,9 +3568,11 @@
   "openrouter#z-ai/glm-5.3-flash#makora": null,
   "openrouter#z-ai/glm-5.3-flash#makora/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#mistral": null,
+  "openrouter#z-ai/glm-5.3-flash#mistral/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#modal/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#modal/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#modal/nvfp4": null,
+  "openrouter#z-ai/glm-5.3-flash#modelrun/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#morph": null,
   "openrouter#z-ai/glm-5.3-flash#morph/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#near-ai/fp8": null,
