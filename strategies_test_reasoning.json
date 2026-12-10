@@ -216,6 +216,9 @@
   "openrouter#deepseek/deepseek-v4-flash#cohere/fp8": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4-flash#cohere/zdr/fp8": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4-flash#coreweave/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash#crusoe/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash#deepinfra/fp4": null,
@@ -299,6 +302,9 @@
   },
   "openrouter#deepseek/deepseek-v4-flash-0731#deepseek/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash-0731#digitalocean": null,
+  "openrouter#deepseek/deepseek-v4-flash-0731#doubleword/fp8": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4-flash-0731#fireworks": null,
   "openrouter#deepseek/deepseek-v4-flash-0731#gmicloud/fp4": {
     "effort": "none"
@@ -539,6 +545,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash#fireworks/us": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash#fireworks/us/spot": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash#gmicloud/fp8": {
     "effort": "none"
   },
@@ -731,10 +740,16 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017#fireworks/spot": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#fireworks/spot/flex": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#fireworks/ultrafast": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#fireworks/us": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#fireworks/us/spot": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#gmicloud/fp8": {
@@ -1191,6 +1206,7 @@
   "openrouter#google/gemma-4-26b-a4b-it:tee#chutes/fp4": {
     "max_tokens": 32
   },
+  "openrouter#google/gemma-4-31b-it#akashml/fp4": null,
   "openrouter#google/gemma-4-31b-it#cerebras/fp16": null,
   "openrouter#google/gemma-4-31b-it#chutes/fp4": null,
   "openrouter#google/gemma-4-31b-it#coreweave/bf16": null,
@@ -1301,6 +1317,9 @@
     "effort": "none"
   },
   "openrouter#inclusionai/ling-3.2-flash#deepinfra/bf16": {
+    "effort": "none"
+  },
+  "openrouter#inclusionai/ling-3.2-flash#makora/fp8": {
     "effort": "none"
   },
   "openrouter#inclusionai/lingsante-3.1-air-vl#deepinfra/fp4": {
@@ -1507,6 +1526,9 @@
   },
   "openrouter#minimax/minimax-m3#venice/fp8": null,
   "openrouter#minimax/minimax-m3.1-flash#digitalocean": {
+    "max_tokens": 1
+  },
+  "openrouter#minimax/minimax-m3.1-flash#doubleword/nvfp4": {
     "max_tokens": 1
   },
   "openrouter#minimax/minimax-m3.1-flash#featherless/fp8": {
@@ -1850,6 +1872,9 @@
   "openrouter#nvidia/nemotron-3-ultra-550b-a55b#fireworks": {
     "effort": "none"
   },
+  "openrouter#nvidia/nemotron-3-ultra-550b-a55b#fireworks/spot": {
+    "effort": "none"
+  },
   "openrouter#nvidia/nemotron-3-ultra-550b-a55b#kt": {
     "effort": "none"
   },
@@ -1861,6 +1886,9 @@
   },
   "openrouter#nvidia/nemotron-3.5-lightning#deepinfra/bf16": null,
   "openrouter#nvidia/nemotron-3.5-lightning#fireworks": {
+    "effort": "none"
+  },
+  "openrouter#nvidia/nemotron-3.5-lightning#fireworks/spot": {
     "effort": "none"
   },
   "openrouter#nvidia/nemotron-3.5-lightning#io-net": {
@@ -2826,6 +2854,9 @@
   "openrouter#qwen/qwen4-max#alibaba": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen4-max#alibaba/us-east-1": {
+    "effort": "none"
+  },
   "openrouter#radixark/daisyrose-27b#deepinfra/bf16": {
     "effort": "none"
   },
@@ -2937,6 +2968,9 @@
     "effort": "none"
   },
   "openrouter#tencent/hy4-flash#fireworks": {
+    "effort": "none"
+  },
+  "openrouter#tencent/hy4-flash#fireworks/spot": {
     "effort": "none"
   },
   "openrouter#tencent/hy4-flash#pearl-research/fp8": {
@@ -3055,6 +3089,9 @@
     "max_tokens": 2
   },
   "openrouter#thinkingmachines/inkling-2-small#primeintellect/fp4": {
+    "max_tokens": 2
+  },
+  "openrouter#thinkingmachines/inkling-2-small#reka": {
     "max_tokens": 2
   },
   "openrouter#thinkingmachines/inkling-2-small#together": {
@@ -3478,6 +3515,7 @@
   "openrouter#z-ai/glm-5.3#deepinfra/fp8": null,
   "openrouter#z-ai/glm-5.3#dekallm": null,
   "openrouter#z-ai/glm-5.3#digitalocean": null,
+  "openrouter#z-ai/glm-5.3#doubleword/fast": null,
   "openrouter#z-ai/glm-5.3#doubleword/nvfp4": null,
   "openrouter#z-ai/glm-5.3#featherless": null,
   "openrouter#z-ai/glm-5.3#fireworks": null,
@@ -3485,6 +3523,7 @@
   "openrouter#z-ai/glm-5.3#fireworks/flex": null,
   "openrouter#z-ai/glm-5.3#fireworks/spot": null,
   "openrouter#z-ai/glm-5.3#fireworks/spot/flex": null,
+  "openrouter#z-ai/glm-5.3#fireworks/us/spot": null,
   "openrouter#z-ai/glm-5.3#friendli": null,
   "openrouter#z-ai/glm-5.3#friendli/zdr": null,
   "openrouter#z-ai/glm-5.3#gmicloud/fp8": null,
@@ -3554,9 +3593,13 @@
   "openrouter#z-ai/glm-5.3-flash#deepinfra/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#dekallm": null,
   "openrouter#z-ai/glm-5.3-flash#digitalocean": null,
+  "openrouter#z-ai/glm-5.3-flash#doubleword/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#fireworks": null,
   "openrouter#z-ai/glm-5.3-flash#fireworks/flex": null,
+  "openrouter#z-ai/glm-5.3-flash#fireworks/spot": null,
+  "openrouter#z-ai/glm-5.3-flash#fireworks/spot/flex": null,
   "openrouter#z-ai/glm-5.3-flash#fireworks/us": null,
+  "openrouter#z-ai/glm-5.3-flash#fireworks/us/spot": null,
   "openrouter#z-ai/glm-5.3-flash#friendli": null,
   "openrouter#z-ai/glm-5.3-flash#friendli/zdr": null,
   "openrouter#z-ai/glm-5.3-flash#gmicloud/fp8": null,
@@ -3620,7 +3663,10 @@
     "max_tokens": 1
   },
   "openrouter#z-ai/glm-5.4#alibaba": null,
+  "openrouter#z-ai/glm-5.4#amazon-bedrock/global": null,
+  "openrouter#z-ai/glm-5.4#amazon-bedrock/us": null,
   "openrouter#z-ai/glm-5.4#baseten/fp8": null,
+  "openrouter#z-ai/glm-5.4#crusoe": null,
   "openrouter#z-ai/glm-5.4#crusoe/fp8": null,
   "openrouter#z-ai/glm-5.4#friendli/zdr": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm": null,

@@ -819,6 +819,12 @@ too_expensive:
   - 9.0
 - api: openrouter
   model: moonshotai/kimi-k3.1-pro
+  provider: kt
+  cost:
+  - 1.8
+  - 9.0
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
   provider: makora
   cost:
   - 2.0
@@ -871,6 +877,12 @@ too_expensive:
   cost:
   - 3.24
   - 16.2
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
+  provider: primalabs/fast
+  cost:
+  - 2.0
+  - 10.0
 - api: openrouter
   model: moonshotai/kimi-k3.1-pro
   provider: primalabs/mxfp4
@@ -1213,6 +1225,12 @@ too_expensive:
   cost:
   - 4.35
   - 8.7
+- api: openrouter
+  model: z-ai/glm-5.1
+  provider: streamlake/fp8
+  cost:
+  - 0.966
+  - 3.036
 - api: openrouter
   model: z-ai/glm-5.3-flash
   provider: baidu/fp8
@@ -3863,10 +3881,17 @@ unprobeable:
   detail: null
 failure_streaks:
   openrouter#google/gemini-nano-banana-3#google-ai-studio:
-    count: 1
+    count: 2
     last_error: 'plain: 400 {"message":"Provider returned error","code":400,"metadata":{"raw":"{\n  \"error\":
       {\n    \"code\": 400,\n    \"message\": \"max_output_tokens is not supported
       for this model.\",\n    \"sta...'
+  openrouter#moonshotai/kimi-k3.1-pro#fireworks/spot:
+    count: 1
+    last_error: 'plain: 400 {"message":"Provider returned error","code":400,"metadata":{"raw":"{\"error\":{\"message\":\"Parameter
+      ''top_p'' is immutable for kimi_k3 and must be 0.95 (thinking mode). Got 1.0.\",\"type\"...'
+  openrouter#moonshotai/kimi-k3.1-pro#fireworks/us/spot:
+    count: 1
+    last_error: 'plain: 400 {"message":"Provider returned error","code":400,"metadata":{"raw":"{\"error\":{\"object\":\"error\",\"type\":\"invalid_request_error\",\"code\":\"invalid_request_error\",\"message\":\"Param...'
   openrouter#openai/gpt-oss-120b#fireworks:
     count: 1
     last_error: 'plain: 404 {"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model
