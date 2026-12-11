@@ -13,6 +13,7 @@
   "openrouter#amazon/ergo-1.0#morph/fp4": null,
   "openrouter#amazon/ergo-1.0#pareto-inference/mxfp4": null,
   "openrouter#amazon/ergo-1.0#primalabs": null,
+  "openrouter#amazon/ergo-1.0#primalabs/fast": null,
   "openrouter#amazon/ergo-1.0#primalabs/mxfp4": null,
   "openrouter#amazon/ergo-1.0#reka": null,
   "openrouter#amazon/ergo-1.0#relace/mxfp4": null,
@@ -631,6 +632,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash#relace/fp4": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash#relace/turbo": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash#river": {
     "effort": "none"
   },
@@ -885,6 +889,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#together/fast": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#together/spot": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#together/us": {
@@ -1177,6 +1184,7 @@
   },
   "openrouter#google/gemma-3n-e4b-it#together": null,
   "openrouter#google/gemma-4-26b-a4b-it#akashml/fp4": null,
+  "openrouter#google/gemma-4-26b-a4b-it#amazon-bedrock/us-east-2": null,
   "openrouter#google/gemma-4-26b-a4b-it#chutes/fp4": null,
   "openrouter#google/gemma-4-26b-a4b-it#cloudflare": null,
   "openrouter#google/gemma-4-26b-a4b-it#coreweave/bf16": null,
@@ -1207,6 +1215,7 @@
     "max_tokens": 32
   },
   "openrouter#google/gemma-4-31b-it#akashml/fp4": null,
+  "openrouter#google/gemma-4-31b-it#amazon-bedrock/us-east-2": null,
   "openrouter#google/gemma-4-31b-it#cerebras/fp16": null,
   "openrouter#google/gemma-4-31b-it#chutes/fp4": null,
   "openrouter#google/gemma-4-31b-it#coreweave/bf16": null,
@@ -1317,6 +1326,9 @@
     "effort": "none"
   },
   "openrouter#inclusionai/ling-3.2-flash#deepinfra/bf16": {
+    "effort": "none"
+  },
+  "openrouter#inclusionai/ling-3.2-flash#deepinfra/fp4": {
     "effort": "none"
   },
   "openrouter#inclusionai/ling-3.2-flash#makora/fp8": {
@@ -1615,6 +1627,7 @@
   "openrouter#mistralai/mistral-large-2407#mistral": null,
   "openrouter#mistralai/mistral-large-2407#mistral/eu": null,
   "openrouter#mistralai/mistral-large-2407#mistral/zdr": null,
+  "openrouter#mistralai/mistral-large-2512#amazon-bedrock/us-east-2": null,
   "openrouter#mistralai/mistral-large-2512#mistral": null,
   "openrouter#mistralai/mistral-large-2512#mistral/eu": null,
   "openrouter#mistralai/mistral-large-2512#mistral/zdr": null,
@@ -1885,6 +1898,7 @@
     "effort": "none"
   },
   "openrouter#nvidia/nemotron-3.5-lightning#deepinfra/bf16": null,
+  "openrouter#nvidia/nemotron-3.5-lightning#deepinfra/fp4": null,
   "openrouter#nvidia/nemotron-3.5-lightning#fireworks": {
     "effort": "none"
   },
@@ -2824,6 +2838,9 @@
     "effort": "none"
   },
   "openrouter#qwen/qwen4-35b-a3b#darkbloom/int4": null,
+  "openrouter#qwen/qwen4-35b-a3b#deepinfra/bf16": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen4-35b-a3b#featherless/bf16": {
     "effort": "none"
   },
@@ -2831,6 +2848,9 @@
     "effort": "none"
   },
   "openrouter#qwen/qwen4-35b-a3b#makora/fp4": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#modal/fp8": {
     "effort": "none"
   },
   "openrouter#qwen/qwen4-35b-a3b#morph/fp8": {
@@ -3046,6 +3066,9 @@
   "openrouter#thinkingmachines/inkling-2-mini#deepinfra/fp4": {
     "max_tokens": 2
   },
+  "openrouter#thinkingmachines/inkling-2-mini#inferact-vllm/nvfp4": {
+    "max_tokens": 2
+  },
   "openrouter#thinkingmachines/inkling-2-mini#io-net/nvfp4": {
     "max_tokens": 2
   },
@@ -3071,6 +3094,9 @@
     "max_tokens": 2
   },
   "openrouter#thinkingmachines/inkling-2-small#deepinfra/fp4": {
+    "max_tokens": 2
+  },
+  "openrouter#thinkingmachines/inkling-2-small#digitalocean": {
     "max_tokens": 2
   },
   "openrouter#thinkingmachines/inkling-2-small#fireworks": {
@@ -3665,6 +3691,7 @@
   "openrouter#z-ai/glm-5.4#alibaba": null,
   "openrouter#z-ai/glm-5.4#amazon-bedrock/global": null,
   "openrouter#z-ai/glm-5.4#amazon-bedrock/us": null,
+  "openrouter#z-ai/glm-5.4#baidu": null,
   "openrouter#z-ai/glm-5.4#baseten/fp8": null,
   "openrouter#z-ai/glm-5.4#crusoe": null,
   "openrouter#z-ai/glm-5.4#crusoe/fp8": null,
