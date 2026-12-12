@@ -9,6 +9,7 @@
   "openrouter#aion-labs/aion-3.5-mini#aion-labs": null,
   "openrouter#aion-labs/aion-rp-llama-3.1-8b#aion-labs": null,
   "openrouter#amazon/ergo-1.0#akashml/fp4": null,
+  "openrouter#amazon/ergo-1.0#chutes/mxfp4": null,
   "openrouter#amazon/ergo-1.0#io-net/fp4": null,
   "openrouter#amazon/ergo-1.0#morph/fp4": null,
   "openrouter#amazon/ergo-1.0#pareto-inference/mxfp4": null,
@@ -608,6 +609,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash#parasail/fp8": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash#particle-ai/global": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash#pearl-research/fp4": {
     "effort": "none"
   },
@@ -825,6 +829,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai/global": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai/us": {
     "effort": "none"
   },
@@ -859,6 +866,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#relace/fp4": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#relace/prime": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#river": {
@@ -1153,6 +1163,7 @@
   "openrouter#google/gemini-3.8-flash#google-ai-studio/priority": {
     "skip": "hidden reasoning"
   },
+  "openrouter#google/gemini-4-hydrogen#google-ai-studio/flex": null,
   "openrouter#google/gemini-nano-banana-2.1#google-vertex/global": {
     "max_tokens": 4
   },
@@ -1230,6 +1241,7 @@
   "openrouter#google/gemma-4-31b-it#dekallm": null,
   "openrouter#google/gemma-4-31b-it#friendli": null,
   "openrouter#google/gemma-4-31b-it#friendli/zdr": null,
+  "openrouter#google/gemma-4-31b-it#inferact-vllm/nvfp4": null,
   "openrouter#google/gemma-4-31b-it#io-net": null,
   "openrouter#google/gemma-4-31b-it#kt": null,
   "openrouter#google/gemma-4-31b-it#makora/fp8": null,
@@ -2841,6 +2853,9 @@
   "openrouter#qwen/qwen4-35b-a3b#deepinfra/bf16": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen4-35b-a3b#deepinfra/fp4": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen4-35b-a3b#featherless/bf16": {
     "effort": "none"
   },
@@ -3654,6 +3669,7 @@
   "openrouter#z-ai/glm-5.3-flash#parasail/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#parasail/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#pareto-inference/nvfp4": null,
+  "openrouter#z-ai/glm-5.3-flash#particle-ai/global": null,
   "openrouter#z-ai/glm-5.3-flash#particle-ai/nvfp4": null,
   "openrouter#z-ai/glm-5.3-flash#particle-ai/nvfp4/fast": null,
   "openrouter#z-ai/glm-5.3-flash#particle-ai/nvfp4/flex": null,
@@ -3698,6 +3714,7 @@
   "openrouter#z-ai/glm-5.4#friendli/zdr": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm/mxfp8": null,
+  "openrouter#z-ai/glm-5.4#mistral/nvfp4": null,
   "openrouter#z-ai/glm-5.4#modal": null,
   "openrouter#z-ai/glm-5.4#nebius/fp8": null,
   "openrouter#z-ai/glm-5.4#primeintellect": null,
