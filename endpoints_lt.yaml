@@ -39,8 +39,8 @@ endpoints_lt:
   model: qwen/qwen3.5-9b
   provider: primeintellect/flex
   cost:
-  - 0.039
-  - 0.058
+  - 0.041
+  - 0.06
 - api: openrouter
   model: nvidia/nemotron-3.5-lightning
   provider: darkbloom/int4
@@ -114,11 +114,11 @@ endpoints_lt:
   - 0.1
   - 0.1
 - api: openrouter
-  model: qwen/qwen3.5-9b
-  provider: primeintellect/bf16
+  model: qwen/qwen4-35b-a3b:tee
+  provider: chutes/fp4
   cost:
-  - 0.083
-  - 0.122
+  - 0.029
+  - 0.175
 - api: openrouter
   model: ibm-granite/granite-4.2-8b
   provider: coreweave/bf16
@@ -143,6 +143,12 @@ endpoints_lt:
   cost:
   - 0.07
   - 0.14
+- api: openrouter
+  model: qwen/qwen3.5-9b
+  provider: primeintellect/bf16
+  cost:
+  - 0.085
+  - 0.125
 - api: openrouter
   model: google/gemma-4-26b-a4b-it
   provider: primeintellect/flex
@@ -228,12 +234,6 @@ endpoints_lt:
   - 0.06164
   - 0.2668
 - api: openrouter
-  model: qwen/qwen4-35b-a3b:tee
-  provider: chutes/fp4
-  cost:
-  - 0.039
-  - 0.29
-- api: openrouter
   model: openai/gpt-oss-120b
   provider: primeintellect/fp4
   cost:
@@ -305,12 +305,6 @@ endpoints_lt:
   cost:
   - 0.075
   - 0.3
-- api: openrouter
-  model: qwen/qwen3.6-35b-a3b
-  provider: primeintellect/flex
-  cost:
-  - 0.044
-  - 0.331
 - api: openrouter
   model: meta-llama/llama-3.2-3b-instruct
   provider: parasail/bf16
@@ -453,8 +447,14 @@ endpoints_lt:
   model: google/gemma-4-26b-a4b-it
   provider: primeintellect/bf16
   cost:
-  - 0.098
-  - 0.354
+  - 0.097
+  - 0.35
+- api: openrouter
+  model: qwen/qwen3.6-35b-a3b
+  provider: primeintellect/flex
+  cost:
+  - 0.053
+  - 0.394
 - api: openrouter
   model: google/gemma-4-31b-it
   provider: inferact-vllm/nvfp4
@@ -494,12 +494,6 @@ endpoints_lt:
 - api: openrouter
   model: google/gemma-4-26b-a4b-it
   provider: parasail/bf16
-  cost:
-  - 0.13
-  - 0.4
-- api: openrouter
-  model: google/gemma-4-26b-a4b-it
-  provider: venice/bf16
   cost:
   - 0.13
   - 0.4
@@ -1105,12 +1099,6 @@ endpoints_lt:
   - 1.5
 - api: openrouter
   model: qwen/qwen3.8-27b
-  provider: primeintellect/flex
-  cost:
-  - 0.059
-  - 1.901
-- api: openrouter
-  model: qwen/qwen3.8-27b
   provider: ionstream/fp8
   cost:
   - 0.04
@@ -1127,6 +1115,12 @@ endpoints_lt:
   cost:
   - 0.8
   - 1.2
+- api: openrouter
+  model: qwen/qwen3.8-27b
+  provider: primeintellect/flex
+  cost:
+  - 0.06
+  - 1.95
 - api: openrouter
   model: qwen/qwen3.8-27b
   provider: wafer/fp8
@@ -1440,6 +1434,12 @@ endpoints_lt:
   - 2.31
   - 7.26
 - api: openrouter
+  model: moonshotai/kimi-k3.1-pro
+  provider: morph/fp8
+  cost:
+  - 1.613
+  - 10.558
+- api: openrouter
   model: openai/gpt-4o
   provider: azure
   cost:
@@ -1469,12 +1469,6 @@ endpoints_lt:
   cost:
   - 2.5
   - 10.0
-- api: openrouter
-  model: moonshotai/kimi-k3.1-pro
-  provider: morph/fp8
-  cost:
-  - 1.731
-  - 11.33
 - api: openrouter
   model: moonshotai/kimi-k3
   provider: kt

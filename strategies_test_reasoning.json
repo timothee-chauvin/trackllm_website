@@ -636,6 +636,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash#relace/fp4": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash#relace/prime": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash#relace/turbo": {
     "effort": "none"
   },
@@ -3585,6 +3588,7 @@
   "openrouter#z-ai/glm-5.3#morph/fp4": null,
   "openrouter#z-ai/glm-5.3#morph/fp8": null,
   "openrouter#z-ai/glm-5.3#nebius/fp4": null,
+  "openrouter#z-ai/glm-5.3#nex-agi/fp8": null,
   "openrouter#z-ai/glm-5.3#novita/fp8": null,
   "openrouter#z-ai/glm-5.3#parasail/fast": null,
   "openrouter#z-ai/glm-5.3#parasail/fp4": null,
@@ -3659,6 +3663,7 @@
   "openrouter#z-ai/glm-5.3-flash#modelrun/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#morph": null,
   "openrouter#z-ai/glm-5.3-flash#morph/fp8": null,
+  "openrouter#z-ai/glm-5.3-flash#morph/turbo": null,
   "openrouter#z-ai/glm-5.3-flash#near-ai/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#nebius/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#nextbit/fp4": null,
@@ -3673,6 +3678,7 @@
   "openrouter#z-ai/glm-5.3-flash#particle-ai/nvfp4": null,
   "openrouter#z-ai/glm-5.3-flash#particle-ai/nvfp4/fast": null,
   "openrouter#z-ai/glm-5.3-flash#particle-ai/nvfp4/flex": null,
+  "openrouter#z-ai/glm-5.3-flash#pearl-research/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#phala/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#phala/nvfp4": null,
   "openrouter#z-ai/glm-5.3-flash#primeintellect": null,
