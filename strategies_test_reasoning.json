@@ -922,6 +922,12 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017:tee#near-ai": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#cloudflare": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#relace/fp4": {
+    "effort": "none"
+  },
   "openrouter#elorian/glimpse#together": {
     "effort": "none"
   },
@@ -1819,10 +1825,16 @@
   "openrouter#moonshotai/kimi-k3#wafer/us": {
     "effort": "none"
   },
+  "openrouter#moonshotai/kimi-k3.1-pro#kt": {
+    "effort": "none"
+  },
   "openrouter#moonshotai/kimi-k3.1-pro#morph/fp8": {
     "effort": "none"
   },
   "openrouter#moonshotai/kimi-k3.1-pro#relace/fp4": {
+    "effort": "none"
+  },
+  "openrouter#moonshotai/kimi-k3.1-pro#relace/prime": {
     "effort": "none"
   },
   "openrouter#moonshotai/kimi-k3.1-pro#sail-research/fp4": null,
