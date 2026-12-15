@@ -3,8 +3,8 @@ endpoints_lt:
   model: mistralai/mistral-nemo
   provider: io-net/fp8
   cost:
-  - 0.01748
-  - 0.0228
+  - 0.023
+  - 0.03
 - api: openrouter
   model: mistralai/mistral-nemo
   provider: nextbit/int4
@@ -39,8 +39,8 @@ endpoints_lt:
   model: qwen/qwen3.5-9b
   provider: primeintellect/flex
   cost:
-  - 0.0425
-  - 0.0625
+  - 0.04
+  - 0.059
 - api: openrouter
   model: nvidia/nemotron-3.5-lightning
   provider: darkbloom/int4
@@ -108,11 +108,23 @@ endpoints_lt:
   - 0.08
   - 0.11
 - api: openrouter
+  model: qwen/qwen3.5-9b
+  provider: primeintellect/bf16
+  cost:
+  - 0.077
+  - 0.114
+- api: openrouter
   model: rekaai/reka-edge
   provider: reka
   cost:
   - 0.1
   - 0.1
+- api: openrouter
+  model: tencent/hy4-flash
+  provider: pearl-research/fp8
+  cost:
+  - 0.04
+  - 0.16
 - api: openrouter
   model: qwen/qwen4-35b-a3b:tee
   provider: chutes/fp4
@@ -144,12 +156,6 @@ endpoints_lt:
   - 0.07
   - 0.14
 - api: openrouter
-  model: qwen/qwen3.5-9b
-  provider: primeintellect/bf16
-  cost:
-  - 0.085
-  - 0.125
-- api: openrouter
   model: google/gemma-4-26b-a4b-it
   provider: primeintellect/flex
   cost:
@@ -168,29 +174,17 @@ endpoints_lt:
   - 0.05
   - 0.2
 - api: openrouter
-  model: tencent/hy4-flash
-  provider: pearl-research/fp8
-  cost:
-  - 0.05
-  - 0.2
-- api: openrouter
-  model: deepseek/deepseek-v4.1-flash-1017
-  provider: sail-research/fp4
-  cost:
-  - 0.026
-  - 0.26
-- api: openrouter
-  model: deepseek/deepseek-v4.1-flash-1017
-  provider: sail-research/fp4/us
-  cost:
-  - 0.026
-  - 0.26
-- api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
   provider: ambient/fp4
   cost:
   - 0.045
   - 0.25
+- api: openrouter
+  model: inclusionai/ling-3.1-flash
+  provider: antdigital/fp8
+  cost:
+  - 0.075
+  - 0.225
 - api: openrouter
   model: bytedance/ui-tars-1.5-7b
   provider: parasail/bf16
@@ -203,6 +197,12 @@ endpoints_lt:
   cost:
   - 0.1
   - 0.2
+- api: openrouter
+  model: google/gemma-4-26b-a4b-it
+  provider: nextbit/fp4
+  cost:
+  - 0.0765
+  - 0.2295
 - api: openrouter
   model: google/gemma-4-26b-a4b-it
   provider: akashml/fp4
@@ -231,10 +231,16 @@ endpoints_lt:
   model: openai/gpt-oss-120b
   provider: primeintellect/fp4
   cost:
-  - 0.105
-  - 0.225
+  - 0.103
+  - 0.22
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
+  provider: pearl-research/fp4
+  cost:
+  - 0.05
+  - 0.3
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
   provider: pearl-research/fp4
   cost:
   - 0.05
@@ -264,12 +270,6 @@ endpoints_lt:
   - 0.09
   - 0.27
 - api: openrouter
-  model: google/gemma-4-26b-a4b-it
-  provider: nextbit/fp4
-  cost:
-  - 0.09
-  - 0.27
-- api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
   provider: cloudflare
   cost:
@@ -294,11 +294,41 @@ endpoints_lt:
   - 0.075
   - 0.3
 - api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: fireworks/spot
+  cost:
+  - 0.075
+  - 0.3
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: pareto-inference/fp8
+  cost:
+  - 0.075
+  - 0.3
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: stepfun/fp8
+  cost:
+  - 0.075
+  - 0.3
+- api: openrouter
   model: meta-llama/llama-3.2-3b-instruct
   provider: parasail/bf16
   cost:
   - 0.05
   - 0.33
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1017
+  provider: sail-research/fp4
+  cost:
+  - 0.09
+  - 0.3
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1017
+  provider: sail-research/fp4/us
+  cost:
+  - 0.09
+  - 0.3
 - api: openrouter
   model: mistralai/mistral-small-3.2-24b-instruct
   provider: parasail/bf16
@@ -324,12 +354,6 @@ endpoints_lt:
   - 0.1
   - 0.3
 - api: openrouter
-  model: deepseek/deepseek-v4.1-flash-1017
-  provider: baidu/fp8
-  cost:
-  - 0.0798
-  - 0.32205
-- api: openrouter
   model: nvidia/nemotron-3.5-super-vl
   provider: darkbloom/nvfp4
   cost:
@@ -338,6 +362,12 @@ endpoints_lt:
 - api: openrouter
   model: qwen/qwen4-35b-a3b
   provider: makora/fp4
+  cost:
+  - 0.06
+  - 0.35
+- api: openrouter
+  model: qwen/qwen4-35b-a3b
+  provider: nextbit/fp4
   cost:
   - 0.06
   - 0.35
@@ -383,6 +413,12 @@ endpoints_lt:
   cost:
   - 0.14
   - 0.28
+- api: openrouter
+  model: google/gemma-4-31b-it
+  provider: primeintellect/fp8
+  cost:
+  - 0.157
+  - 0.263
 - api: openrouter
   model: qwen/qwen3.5-9b
   provider: primeintellect/fast
@@ -435,20 +471,14 @@ endpoints_lt:
   model: google/gemma-4-26b-a4b-it
   provider: primeintellect/bf16
   cost:
-  - 0.098
-  - 0.351
+  - 0.096
+  - 0.347
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
   provider: streamlake/fp8
   cost:
   - 0.09
   - 0.36
-- api: openrouter
-  model: google/gemma-4-31b-it
-  provider: inferact-vllm/nvfp4
-  cost:
-  - 0.12
-  - 0.34
 - api: openrouter
   model: google/gemma-4-31b-it
   provider: makora/fp8
@@ -461,6 +491,24 @@ endpoints_lt:
   cost:
   - 0.125
   - 0.34
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: fireworks/us/spot
+  cost:
+  - 0.09375
+  - 0.375
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: inferact-vllm
+  cost:
+  - 0.049
+  - 0.44
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1017
+  provider: baidu/fp8
+  cost:
+  - 0.09772
+  - 0.39437
 - api: openrouter
   model: qwen/qwen3.6-35b-a3b
   provider: primeintellect/flex
@@ -498,23 +546,17 @@ endpoints_lt:
   - 0.2
   - 0.335
 - api: openrouter
-  model: google/gemma-4-31b-it
-  provider: primeintellect/fp8
-  cost:
-  - 0.2
-  - 0.335
-- api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
   provider: wafer/us
   cost:
   - 0.036
   - 0.5
 - api: openrouter
-  model: deepseek/deepseek-v4.1-flash-1017
-  provider: particle-ai/global
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: wafer/us
   cost:
-  - 0.09
-  - 0.45
+  - 0.036
+  - 0.5
 - api: openrouter
   model: qwen/qwen3-32b
   provider: tenstorrent/fp8
@@ -541,6 +583,12 @@ endpoints_lt:
   - 0.5
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
+  provider: wafer/mxfp4
+  cost:
+  - 0.066
+  - 0.5
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
   provider: wafer/mxfp4
   cost:
   - 0.066
@@ -576,6 +624,18 @@ endpoints_lt:
   - 0.1
   - 0.5
 - api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: cohere/fp8
+  cost:
+  - 0.1
+  - 0.5
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: primeintellect
+  cost:
+  - 0.12
+  - 0.48
+- api: openrouter
   model: nvidia/nemotron-3.5-super-vl
   provider: io-net/nvfp4
   cost:
@@ -606,6 +666,12 @@ endpoints_lt:
   - 0.15
   - 0.47
 - api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: modal
+  cost:
+  - 0.125
+  - 0.5
+- api: openrouter
   model: nvidia/nemotron-3.5-super-vl
   provider: primalabs/nvfp4
   cost:
@@ -617,6 +683,18 @@ endpoints_lt:
   cost:
   - 0.15
   - 0.5
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: primalabs/mxfp4
+  cost:
+  - 0.135
+  - 0.54
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: makora/fp8
+  cost:
+  - 0.1
+  - 0.6
 - api: openrouter
   model: meta-llama/llama-3.3-70b-instruct
   provider: akashml/fp8
@@ -648,8 +726,32 @@ endpoints_lt:
   - 0.15
   - 0.6
 - api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1017
+  provider: hyperbolic/fp8
+  cost:
+  - 0.15
+  - 0.6
+- api: openrouter
   model: deepseek/deepseek-v4.1-flash-1214
   provider: cloudflare
+  cost:
+  - 0.15
+  - 0.6
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: coreweave/fp8
+  cost:
+  - 0.15
+  - 0.6
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: fireworks
+  cost:
+  - 0.15
+  - 0.6
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: parasail/fp8
   cost:
   - 0.15
   - 0.6
@@ -780,6 +882,12 @@ endpoints_lt:
   - 0.2
   - 0.7
 - api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1017
+  provider: anyscale
+  cost:
+  - 0.18
+  - 0.72
+- api: openrouter
   model: openai/gpt-oss-120b
   provider: parasail/fast
   cost:
@@ -798,11 +906,23 @@ endpoints_lt:
   - 0.12
   - 0.8
 - api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: fireworks/us
+  cost:
+  - 0.1875
+  - 0.75
+- api: openrouter
   model: qwen/qwen3-235b-a22b-2507
   provider: parasail/fp8
   cost:
   - 0.14
   - 0.8
+- api: openrouter
+  model: qwen/qwen3.6-35b-a3b
+  provider: primeintellect/fp8
+  cost:
+  - 0.111
+  - 0.835
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
   provider: makora/fp8
@@ -811,6 +931,18 @@ endpoints_lt:
   - 0.8
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
+  provider: particle-ai/global
+  cost:
+  - 0.05
+  - 0.9
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1017
+  provider: particle-ai/us
+  cost:
+  - 0.05
+  - 0.9
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
   provider: particle-ai/us
   cost:
   - 0.05
@@ -825,7 +957,7 @@ endpoints_lt:
   model: deepseek/deepseek-v4.1-flash-1017
   provider: inceptron/fp4
   cost:
-  - 0.18
+  - 0.175
   - 0.8
 - api: openrouter
   model: qwen/qwen3.6-35b-a3b
@@ -833,12 +965,6 @@ endpoints_lt:
   cost:
   - 0.1
   - 0.88
-- api: openrouter
-  model: qwen/qwen3.6-35b-a3b
-  provider: primeintellect/fp8
-  cost:
-  - 0.117
-  - 0.878
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
   provider: together/spot
@@ -856,6 +982,18 @@ endpoints_lt:
   provider: parasail/bf16
   cost:
   - 0.25
+  - 0.75
+- api: openrouter
+  model: google/gemma-4-31b-it
+  provider: inferact-vllm/nvfp4
+  cost:
+  - 0.26
+  - 0.75
+- api: openrouter
+  model: google/gemma-4-31b-it
+  provider: inferact-vllm/openrouter
+  cost:
+  - 0.26
   - 0.75
 - api: openrouter
   model: qwen/qwen-plus
@@ -894,12 +1032,6 @@ endpoints_lt:
   - 0.23
   - 0.96
 - api: openrouter
-  model: inclusionai/ling-3.1-flash
-  provider: antdigital/fp8
-  cost:
-  - 0.3
-  - 0.9
-- api: openrouter
   model: inclusionai/ling-3.2-flash
   provider: makora/fp8
   cost:
@@ -920,6 +1052,12 @@ endpoints_lt:
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
   provider: modal
+  cost:
+  - 0.25
+  - 1.0
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: modal/fast
   cost:
   - 0.25
   - 1.0
@@ -1086,6 +1224,12 @@ endpoints_lt:
   - 0.2
   - 1.5
 - api: openrouter
+  model: qwen/qwen3.8-27b
+  provider: primeintellect/flex
+  cost:
+  - 0.053
+  - 1.73
+- api: openrouter
   model: qwen/qwen2.5-vl-72b-instruct
   provider: parasail/fp8
   cost:
@@ -1104,6 +1248,12 @@ endpoints_lt:
   - 0.375
   - 1.5
 - api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: fireworks/ultrafast
+  cost:
+  - 0.375
+  - 1.5
+- api: openrouter
   model: qwen/qwen3.8-27b
   provider: ionstream/fp8
   cost:
@@ -1115,12 +1265,6 @@ endpoints_lt:
   cost:
   - 0.8
   - 1.2
-- api: openrouter
-  model: qwen/qwen3.8-27b
-  provider: primeintellect/flex
-  cost:
-  - 0.06
-  - 1.95
 - api: openrouter
   model: qwen/qwen3.8-27b
   provider: wafer/fp8
@@ -1236,6 +1380,12 @@ endpoints_lt:
   - 0.249
   - 2.43
 - api: openrouter
+  model: morph/morph-v3-large
+  provider: morph/fp8
+  cost:
+  - 0.9
+  - 1.9
+- api: openrouter
   model: qwen/qwen3.8-27b
   provider: alibaba
   cost:
@@ -1256,6 +1406,12 @@ endpoints_lt:
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017
   provider: together/fast
+  cost:
+  - 0.6
+  - 2.4
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: particle-ai/us/fast
   cost:
   - 0.6
   - 2.4
@@ -1317,8 +1473,8 @@ endpoints_lt:
   model: deepseek/deepseek-v4-pro-0813
   provider: pearl-research/fp8
   cost:
-  - 1.1
-  - 3.3
+  - 1.05
+  - 3.2
 - api: openrouter
   model: z-ai/glm-5.2
   provider: alibaba/fp8/us-east-1
@@ -1437,8 +1593,8 @@ endpoints_lt:
   model: moonshotai/kimi-k3.1-pro
   provider: morph/fp8
   cost:
-  - 1.567
-  - 10.259
+  - 1.593
+  - 10.429
 - api: openrouter
   model: openai/gpt-4o
   provider: azure
@@ -1471,15 +1627,15 @@ endpoints_lt:
   - 10.0
 - api: openrouter
   model: moonshotai/kimi-k3
-  provider: kt
+  provider: makora/fp4
   cost:
-  - 2.0
+  - 0.8
   - 15.0
 - api: openrouter
   model: moonshotai/kimi-k3
-  provider: makora/fp4
+  provider: kt
   cost:
-  - 3.0
+  - 2.0
   - 15.0
 - api: openrouter
   model: openai/gpt-4o-2024-05-13
