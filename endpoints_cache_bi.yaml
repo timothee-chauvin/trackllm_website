@@ -542,6 +542,18 @@ too_expensive:
   - 0.1
   - 0.5
 - api: openrouter
+  model: meta/muse-ember-1.1
+  provider: google-vertex/global
+  cost:
+  - 0.07
+  - 0.35
+- api: openrouter
+  model: meta/muse-ember-1.1
+  provider: meta
+  cost:
+  - 0.07
+  - 0.35
+- api: openrouter
   model: meta/muse-spark-1.1
   provider: meta
   cost:
@@ -769,6 +781,12 @@ too_expensive:
   cost:
   - 1.8
   - 9.0
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
+  provider: doubleword/mxfp4/eu
+  cost:
+  - 1.45
+  - 7.25
 - api: openrouter
   model: moonshotai/kimi-k3.1-pro
   provider: inferact-vllm
@@ -1586,6 +1604,12 @@ bad_temperature:
   cost:
   - 1.5
   - 7.5
+- api: openrouter
+  model: juice/juice-1
+  provider: juice
+  cost:
+  - 4.0
+  - 22.0
 - api: openrouter
   model: moonshotai/kimi-k2.7-code
   provider: moonshotai
@@ -2445,6 +2469,12 @@ bad_temperature:
   - 5.0
   - 30.0
 - api: openrouter
+  model: reflection/beam-1.0-501b-a23b
+  provider: reflection
+  cost:
+  - 0.125
+  - 0.4
+- api: openrouter
   model: relace/relace-apply-3
   provider: relace/fp8
   cost:
@@ -2601,6 +2631,16 @@ unprobeable:
   - 0.149
   reason: batch
   detail: null
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: deepseek
+  cost:
+  - 0.15
+  - 0.6
+  reason: flaky
+  detail: 'plain: 404 {"message":"0 endpoints out of 1 requested are available matching
+    your guardrail restrictions and data policy. We removed them for the following
+    reasons (an endpoint may have matched multip...'
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1214:batch
   provider: morph/fp8
@@ -3683,13 +3723,8 @@ failure_streaks:
     last_error: 'plain: 404 {"message":"0 endpoints out of 1 requested are available
       matching your guardrail restrictions and data policy. We removed them for the
       following reasons (an endpoint may have matched multip...'
-  openrouter#deepseek/deepseek-v4.1-flash-1214#baseten:
+  openrouter#qwen/qwen3.8-flash-next#featherless/fp8:
     count: 1
-    last_error: 'plain: 429 {"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4.1-flash-1214
+    last_error: 'plain: 429 {"message":"Provider returned error","code":429,"metadata":{"raw":"qwen/qwen3.8-flash-next
       is temporarily rate-limited upstream. Please retry shortly, or add your own
-      provider key...'
-  openrouter#deepseek/deepseek-v4.1-flash-1214#deepseek:
-    count: 2
-    last_error: 'plain: 404 {"message":"0 endpoints out of 1 requested are available
-      matching your guardrail restrictions and data policy. We removed them for the
-      following reasons (an endpoint may have matched multip...'
+      provider key to use yo...'
