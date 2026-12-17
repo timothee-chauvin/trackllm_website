@@ -765,6 +765,12 @@ too_expensive:
   - 10.0
 - api: openrouter
   model: moonshotai/kimi-k3.1-pro
+  provider: azure
+  cost:
+  - 2.3
+  - 11.5
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
   provider: deepinfra/bf16
   cost:
   - 1.9
@@ -787,6 +793,12 @@ too_expensive:
   cost:
   - 1.45
   - 7.25
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
+  provider: featherless/mxfp4
+  cost:
+  - 2.0
+  - 10.0
 - api: openrouter
   model: moonshotai/kimi-k3.1-pro
   provider: inferact-vllm
@@ -943,6 +955,12 @@ too_expensive:
   cost:
   - 0.9
   - 1.9
+- api: openrouter
+  model: nvidia/nemotron-3-ultra-550b-a55b
+  provider: coreweave/bf16
+  cost:
+  - 0.5
+  - 2.15
 - api: openrouter
   model: openai/gpt-oss-20b
   provider: siliconflow/fp8
@@ -2452,6 +2470,18 @@ bad_temperature:
   - 40.0
 - api: openrouter
   model: openai/gpt-6.3-astra
+  provider: azure
+  cost:
+  - 8.0
+  - 40.0
+- api: openrouter
+  model: openai/gpt-6.3-astra
+  provider: google-vertex/global
+  cost:
+  - 8.0
+  - 40.0
+- api: openrouter
+  model: openai/gpt-6.3-astra
   provider: openai
   cost:
   - 8.0
@@ -2647,6 +2677,14 @@ unprobeable:
   cost:
   - 0.05
   - 0.2
+  reason: batch
+  detail: null
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214:batch
+  provider: sail-research/fp4
+  cost:
+  - 0.05
+  - 0.15
   reason: batch
   detail: null
 - api: openrouter
