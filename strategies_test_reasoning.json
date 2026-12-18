@@ -853,6 +853,12 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai/fp8": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai/fp8/fast": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#particle-ai/global": {
     "effort": "none"
   },
@@ -946,6 +952,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#alibaba": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#anyscale": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#baseten": {
     "effort": "none"
   },
@@ -991,7 +1000,13 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#fireworks": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#fireworks/flex": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#fireworks/spot": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#fireworks/spot/flex": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#fireworks/ultrafast": {
@@ -1001,6 +1016,12 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#fireworks/us/spot": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#hyperbolic/fp4": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#inceptron/fp4": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#inferact-vllm": {
@@ -1066,6 +1087,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#reka": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#relace": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#relace/fp4": {
     "effort": "none"
   },
@@ -1096,10 +1120,16 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#together/spot": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#together/us": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#wafer/mxfp4": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#wafer/us": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214:tee#tinfoil": {
     "effort": "none"
   },
   "openrouter#elorian/glimpse#together": {
@@ -1821,6 +1851,12 @@
   "openrouter#mistralai/ministral-8b-2512#mistral/eu": null,
   "openrouter#mistralai/ministral-8b-2512#mistral/zdr": null,
   "openrouter#mistralai/ministral-8b-2512#nextbit/fp8": null,
+  "openrouter#mistralai/mistral-5-flash#mistral/zdr": {
+    "max_tokens": 1
+  },
+  "openrouter#mistralai/mistral-5-nano#mistral/zdr": {
+    "max_tokens": 1
+  },
   "openrouter#mistralai/mistral-large#mistral": null,
   "openrouter#mistralai/mistral-large#mistral/eu": null,
   "openrouter#mistralai/mistral-large#mistral/zdr": null,
@@ -2534,6 +2570,9 @@
   "openrouter#particle-ai/particle-1#particle-ai": {
     "effort": "none"
   },
+  "openrouter#particle-ai/particle-1#particle-ai/fp8": {
+    "effort": "none"
+  },
   "openrouter#particle-ai/particle-1#particle-ai/us": {
     "effort": "none"
   },
@@ -3142,6 +3181,9 @@
     "max_tokens": 4
   },
   "openrouter#reflection/beam-1.0-501b-a23b#together": {
+    "max_tokens": 4
+  },
+  "openrouter#reflection/beam-1.0-501b-a23b#together/us": {
     "max_tokens": 4
   },
   "openrouter#rekaai/reka-edge#reka": null,
@@ -3885,6 +3927,7 @@
   "openrouter#z-ai/glm-5.3-flash#inference-net/us": null,
   "openrouter#z-ai/glm-5.3-flash#inworld": null,
   "openrouter#z-ai/glm-5.3-flash#io-net/fp8": null,
+  "openrouter#z-ai/glm-5.3-flash#ionstream/nvfp4": null,
   "openrouter#z-ai/glm-5.3-flash#kt": null,
   "openrouter#z-ai/glm-5.3-flash#makora": null,
   "openrouter#z-ai/glm-5.3-flash#makora/fp4": null,
