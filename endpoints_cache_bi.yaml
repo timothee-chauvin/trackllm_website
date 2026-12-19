@@ -500,6 +500,30 @@ too_expensive:
   - 5.4
   - 27.0
 - api: openrouter
+  model: google/gemini-helium
+  provider: google-ai-studio
+  cost:
+  - 1.5
+  - 7.5
+- api: openrouter
+  model: google/gemini-helium
+  provider: google-ai-studio/priority
+  cost:
+  - 2.7
+  - 13.5
+- api: openrouter
+  model: google/gemini-helium
+  provider: google-vertex/global
+  cost:
+  - 1.5
+  - 7.5
+- api: openrouter
+  model: google/gemini-helium
+  provider: google-vertex/global/priority
+  cost:
+  - 2.7
+  - 13.5
+- api: openrouter
   model: google/gemini-nano-banana-2.1
   provider: google-ai-studio
   cost:
@@ -699,6 +723,12 @@ too_expensive:
   - 22.5
 - api: openrouter
   model: moonshotai/kimi-k3
+  provider: inferact-vllm/us
+  cost:
+  - 1.15
+  - 12.4
+- api: openrouter
+  model: moonshotai/kimi-k3
   provider: inference-net/fast
   cost:
   - 1.87
@@ -811,6 +841,12 @@ too_expensive:
   cost:
   - 2.0
   - 10.0
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
+  provider: fireworks/ultrafast
+  cost:
+  - 5.0
+  - 25.0
 - api: openrouter
   model: moonshotai/kimi-k3.1-pro
   provider: inferact-vllm
@@ -961,6 +997,12 @@ too_expensive:
   cost:
   - 1.8
   - 9.0
+- api: openrouter
+  model: moonshotai/kimi-k3:tee
+  provider: chutes/mxfp4
+  cost:
+  - 1.85
+  - 9.5
 - api: openrouter
   model: morph/morph-v3-fast
   provider: morph/fp8
@@ -1706,6 +1748,12 @@ bad_temperature:
   cost:
   - 4.0
   - 20.0
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro
+  provider: ornn
+  cost:
+  - 1.0
+  - 5.05
 - api: openrouter
   model: openai/gpt-5
   provider: azure
@@ -2596,6 +2644,14 @@ bad_temperature:
   - 0.0
 unprobeable:
 - api: openrouter
+  model: amazon/ergo-1.0:batch
+  provider: morph/fp4
+  cost:
+  - 0.5
+  - 1.5
+  reason: batch
+  detail: null
+- api: openrouter
   model: anthropic/claude-fable-5.1:batch
   provider: anthropic
   cost:
@@ -3077,6 +3133,14 @@ unprobeable:
   cost:
   - 1.5
   - 7.5
+  reason: batch
+  detail: null
+- api: openrouter
+  model: google/gemini-helium:batch
+  provider: google-vertex/global
+  cost:
+  - 0.75
+  - 3.75
   reason: batch
   detail: null
 - api: openrouter
@@ -3810,10 +3874,20 @@ failure_streaks:
       matching your guardrail restrictions and data policy. We removed them for the
       following reasons (an endpoint may have matched multip...'
   openrouter#deepseek/deepseek-v4.1-flash-1017#mistral/contributor:
-    count: 1
+    count: 2
     last_error: 'plain: 404 {"message":"0 endpoints out of 1 requested are available
       matching your guardrail restrictions and data policy. We removed them for the
       following reasons (an endpoint may have matched multip...'
+  openrouter#google/gemma-4-26b-a4b-it:tee#cohere/bf16:
+    count: 1
+    last_error: 'plain: 400 {"message":"Content moderation, which this request requires,
+      is not available on the TEE tier because it sends request content outside the
+      provider enclave. Choose an endpoint that doesn''t ...'
+  openrouter#google/gemma-4-31b-it:tee#cohere/fp8:
+    count: 1
+    last_error: 'plain: 400 {"message":"Content moderation, which this request requires,
+      is not available on the TEE tier because it sends request content outside the
+      provider enclave. Choose an endpoint that doesn''t ...'
   openrouter#openai/gpt-oss-120b#together:
     count: 1
     last_error: '{"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model
@@ -3823,13 +3897,18 @@ failure_streaks:
     last_error: 'plain: 429 {"message":"Provider returned error","code":429,"metadata":{"raw":"qwen/qwen3.8-flash-next
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use yo...'
-  openrouter#z-ai/glm-5.3#mistral/contributor:
+  openrouter#qwen/qwen4-35b-a3b:tee#cohere/fp8:
     count: 1
+    last_error: 'plain: 400 {"message":"Content moderation, which this request requires,
+      is not available on the TEE tier because it sends request content outside the
+      provider enclave. Choose an endpoint that doesn''t ...'
+  openrouter#z-ai/glm-5.3#mistral/contributor:
+    count: 2
     last_error: 'plain: 404 {"message":"0 endpoints out of 1 requested are available
       matching your guardrail restrictions and data policy. We removed them for the
       following reasons (an endpoint may have matched multip...'
   openrouter#z-ai/glm-5.3-flash#mistral/contributor:
-    count: 1
+    count: 2
     last_error: 'plain: 404 {"message":"0 endpoints out of 1 requested are available
       matching your guardrail restrictions and data policy. We removed them for the
       following reasons (an endpoint may have matched multip...'
