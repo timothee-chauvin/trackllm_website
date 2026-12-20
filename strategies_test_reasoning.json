@@ -1087,6 +1087,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#pearl-research/fp4": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#perplexity": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#primalabs/mxfp4": {
     "effort": "none"
   },
@@ -1436,6 +1439,7 @@
   "openrouter#google/gemma-4-26b-a4b-it#deepinfra/fp8": null,
   "openrouter#google/gemma-4-26b-a4b-it#dekallm/bf16": null,
   "openrouter#google/gemma-4-26b-a4b-it#google-vertex/global": null,
+  "openrouter#google/gemma-4-26b-a4b-it#inferact-vllm/nvfp4": null,
   "openrouter#google/gemma-4-26b-a4b-it#inworld": null,
   "openrouter#google/gemma-4-26b-a4b-it#io-net/bf16": null,
   "openrouter#google/gemma-4-26b-a4b-it#io-net/fp8": null,
@@ -3036,6 +3040,9 @@
   "openrouter#qwen/qwen3.8-27b#gmicloud/fp8": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen3.8-27b#inferact-vllm/nvfp4": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen3.8-27b#io-net/fp8": {
     "effort": "none"
   },
@@ -3563,6 +3570,9 @@
     "effort": "none"
   },
   "openrouter#xiaomi/mimo-v2.6-flash#relace/mxfp4": {
+    "effort": "none"
+  },
+  "openrouter#xiaomi/mimo-v2.6-flash#streamlake": {
     "effort": "none"
   },
   "openrouter#xiaomi/mimo-v2.6-flash#tenstorrent/fp8": {
