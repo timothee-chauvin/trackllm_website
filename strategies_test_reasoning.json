@@ -997,6 +997,12 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#doubleword/fp4/us": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#doubleword/fp8": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#doubleword/fp8/us": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#doubleword/us/fast": {
     "effort": "none"
   },
@@ -1039,10 +1045,16 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#inferact-vllm/openrouter": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#inference-net/fast": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#inference-net/fp8": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#inference-net/fp8/us": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#inference-net/us/fast": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#inworld": {
@@ -1503,6 +1515,7 @@
   "openrouter#google/gemma-4-31b-it#venice/fp4": null,
   "openrouter#google/gemma-4-31b-it#wandb/bf16": null,
   "openrouter#google/gemma-4-31b-it:tee#chutes/fp4": null,
+  "openrouter#google/gemma-4-31b-it:tee#tinfoil": null,
   "openrouter#gryphe/mythomax-l2-13b#deepinfra/fp16": null,
   "openrouter#gryphe/mythomax-l2-13b#mancer/fp8": null,
   "openrouter#gryphe/mythomax-l2-13b#nextbit/int4": null,
@@ -1678,6 +1691,9 @@
     "skip": "hidden reasoning"
   },
   "openrouter#meta-llama/llama-guard-4-12b#together": null,
+  "openrouter#meta/muse-glimmer-1.5#io-net/fp4": {
+    "max_tokens": 4
+  },
   "openrouter#meta/muse-glimmer-30b#deepinfra/bf16": {
     "max_tokens": 4
   },
@@ -3313,6 +3329,9 @@
   "openrouter#tencent/hy4-flash#deepinfra/fp8": {
     "effort": "none"
   },
+  "openrouter#tencent/hy4-flash#featherless/fp8": {
+    "effort": "none"
+  },
   "openrouter#tencent/hy4-flash#fireworks": {
     "effort": "none"
   },
@@ -3456,6 +3475,9 @@
     "max_tokens": 2
   },
   "openrouter#thinkingmachines/inkling-2-small#together": {
+    "max_tokens": 2
+  },
+  "openrouter#thinkingmachines/inkling-2-small:tee#tinfoil": {
     "max_tokens": 2
   },
   "openrouter#thinkingmachines/inkling-small#baseten/fp8": {

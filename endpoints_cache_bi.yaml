@@ -1707,6 +1707,12 @@ bad_temperature:
   - 1.5
   - 7.5
 - api: openrouter
+  model: google/gemma-4-31b-it:tee
+  provider: tinfoil
+  cost:
+  - 0.4
+  - 1.0
+- api: openrouter
   model: juice/juice-1
   provider: juice
   cost:
@@ -2660,6 +2666,12 @@ bad_temperature:
   cost:
   - 0.04
   - 0.0
+- api: openrouter
+  model: thinkingmachines/inkling-2-small:tee
+  provider: tinfoil
+  cost:
+  - 0.3
+  - 1.0
 unprobeable:
 - api: openrouter
   model: amazon/ergo-1.0:batch
@@ -3195,6 +3207,26 @@ unprobeable:
   - 0.05
   reason: flaky
   detail: 'cached: hidden reasoning'
+- api: openrouter
+  model: google/gemma-4-26b-a4b-it:tee
+  provider: cohere/bf16
+  cost:
+  - 0.032
+  - 0.117
+  reason: flaky
+  detail: 'plain: 400 {"message":"Content moderation, which this request requires,
+    is not available on the TEE tier because it sends request content outside the
+    provider enclave. Choose an endpoint that doesn''t ...'
+- api: openrouter
+  model: google/gemma-4-31b-it:tee
+  provider: cohere/fp8
+  cost:
+  - 0.096
+  - 0.296
+  reason: flaky
+  detail: 'plain: 400 {"message":"Content moderation, which this request requires,
+    is not available on the TEE tier because it sends request content outside the
+    provider enclave. Choose an endpoint that doesn''t ...'
 - api: openrouter
   model: meta-llama/llama-3.1-70b-instruct
   provider: amazon-bedrock
@@ -3808,6 +3840,16 @@ unprobeable:
   reason: batch
   detail: null
 - api: openrouter
+  model: qwen/qwen4-35b-a3b:tee
+  provider: cohere/fp8
+  cost:
+  - 0.029
+  - 0.175
+  reason: flaky
+  detail: 'plain: 400 {"message":"Content moderation, which this request requires,
+    is not available on the TEE tier because it sends request content outside the
+    provider enclave. Choose an endpoint that doesn''t ...'
+- api: openrouter
   model: stepfun/step-5
   provider: together
   cost:
@@ -3929,27 +3971,17 @@ failure_streaks:
     last_error: 'plain: 404 {"message":"0 endpoints out of 1 requested are available
       matching your guardrail restrictions and data policy. We removed them for the
       following reasons (an endpoint may have matched multip...'
-  openrouter#google/gemma-4-26b-a4b-it:tee#cohere/bf16:
-    count: 2
-    last_error: 'plain: 400 {"message":"Content moderation, which this request requires,
-      is not available on the TEE tier because it sends request content outside the
-      provider enclave. Choose an endpoint that doesn''t ...'
-  openrouter#google/gemma-4-31b-it:tee#cohere/fp8:
-    count: 2
-    last_error: 'plain: 400 {"message":"Content moderation, which this request requires,
-      is not available on the TEE tier because it sends request content outside the
-      provider enclave. Choose an endpoint that doesn''t ...'
   openrouter#openai/gpt-oss-120b#together:
     count: 1
     last_error: '{"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model
       not found\",\"type\":\"not_found\",\"param\":null}}\n","provider_name":"Together","is_byok":false}}'
+  openrouter#qwen/qwen3.8-27b:tee#cohere:
+    count: 1
+    last_error: 'plain: 400 {"message":"Content moderation, which this request requires,
+      is not available on the TEE tier because it sends request content outside the
+      provider enclave. Choose an endpoint that doesn''t ...'
   openrouter#qwen/qwen3.8-flash-next#featherless/fp8:
     count: 1
     last_error: 'plain: 429 {"message":"Provider returned error","code":429,"metadata":{"raw":"qwen/qwen3.8-flash-next
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use yo...'
-  openrouter#qwen/qwen4-35b-a3b:tee#cohere/fp8:
-    count: 2
-    last_error: 'plain: 400 {"message":"Content moderation, which this request requires,
-      is not available on the TEE tier because it sends request content outside the
-      provider enclave. Choose an endpoint that doesn''t ...'
