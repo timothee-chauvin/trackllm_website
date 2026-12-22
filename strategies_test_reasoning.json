@@ -318,6 +318,9 @@
   "openrouter#deepseek/deepseek-v4-flash-0731#inworld": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4-flash-0731#inworld/us": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4-flash-0731#io-net/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash-0731#ionstream/fp4": null,
   "openrouter#deepseek/deepseek-v4-flash-0731#makora": {
@@ -450,6 +453,7 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4-pro-0813#inworld": null,
+  "openrouter#deepseek/deepseek-v4-pro-0813#inworld/us": null,
   "openrouter#deepseek/deepseek-v4-pro-0813#io-net/fp8": null,
   "openrouter#deepseek/deepseek-v4-pro-0813#ionstream": null,
   "openrouter#deepseek/deepseek-v4-pro-0813#ionstream/fp4": null,
@@ -799,6 +803,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017#inworld": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#inworld/us": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#ionstream": {
     "effort": "none"
   },
@@ -955,6 +962,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#anyscale": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#anyscale/prime": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#baseten": {
     "effort": "none"
   },
@@ -1060,6 +1070,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#inworld": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#inworld/us": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#ionstream": {
     "effort": "none"
   },
@@ -1082,6 +1095,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#morph/fp8": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#nex-agi": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#parasail/fp8": {
@@ -1453,6 +1469,7 @@
   "openrouter#google/gemma-4-26b-a4b-it#google-vertex/global": null,
   "openrouter#google/gemma-4-26b-a4b-it#inferact-vllm/nvfp4": null,
   "openrouter#google/gemma-4-26b-a4b-it#inworld": null,
+  "openrouter#google/gemma-4-26b-a4b-it#inworld/us": null,
   "openrouter#google/gemma-4-26b-a4b-it#io-net/bf16": null,
   "openrouter#google/gemma-4-26b-a4b-it#io-net/fp8": null,
   "openrouter#google/gemma-4-26b-a4b-it#ionstream/bf16": null,
@@ -1494,8 +1511,10 @@
   "openrouter#google/gemma-4-31b-it#inferact-vllm/nvfp4": null,
   "openrouter#google/gemma-4-31b-it#inferact-vllm/openrouter": null,
   "openrouter#google/gemma-4-31b-it#inworld": null,
+  "openrouter#google/gemma-4-31b-it#inworld/us": null,
   "openrouter#google/gemma-4-31b-it#io-net": null,
   "openrouter#google/gemma-4-31b-it#kt": null,
+  "openrouter#google/gemma-4-31b-it#kt/nvfp4": null,
   "openrouter#google/gemma-4-31b-it#makora/fp8": null,
   "openrouter#google/gemma-4-31b-it#modal": null,
   "openrouter#google/gemma-4-31b-it#modelrun/fp4": null,
@@ -1612,6 +1631,9 @@
   "openrouter#inference-net/schematron-v2-turbo#inference-net/bf16": null,
   "openrouter#inference-net/schematron-v2-turbo#inference-net/us": null,
   "openrouter#kt/midm-k-3.0-pro#kt": {
+    "effort": "none"
+  },
+  "openrouter#kt/midm-k-3.0-pro#kt/nvfp4": {
     "effort": "none"
   },
   "openrouter#kwaipilot/kat-coder-air-v2.5#streamlake": {
@@ -2100,6 +2122,9 @@
   "openrouter#moonshotai/kimi-k3.1-pro#kt": {
     "effort": "none"
   },
+  "openrouter#moonshotai/kimi-k3.1-pro#kt/mxfp4": {
+    "effort": "none"
+  },
   "openrouter#moonshotai/kimi-k3.1-pro#morph/fp8": {
     "effort": "none"
   },
@@ -2128,6 +2153,9 @@
   "openrouter#morph/morph-v3-large#morph": null,
   "openrouter#morph/morph-v3-large#morph/fp8": null,
   "openrouter#motif-technologies/motif-3#kt": {
+    "effort": "none"
+  },
+  "openrouter#motif-technologies/motif-3#kt/nvfp4": {
     "effort": "none"
   },
   "openrouter#nex-agi/nex-ic#nex-agi/fp8": {
@@ -2200,6 +2228,9 @@
     "effort": "none"
   },
   "openrouter#nvidia/nemotron-3-ultra-550b-a55b#kt": {
+    "effort": "none"
+  },
+  "openrouter#nvidia/nemotron-3-ultra-550b-a55b#kt/nvfp4": {
     "effort": "none"
   },
   "openrouter#nvidia/nemotron-3-ultra-550b-a55b#together": null,
@@ -3177,6 +3208,9 @@
   "openrouter#qwen/qwen4-35b-a3b#inworld": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen4-35b-a3b#inworld/us": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen4-35b-a3b#io-net/fp8": {
     "effort": "none"
   },
@@ -3420,6 +3454,9 @@
   "openrouter#thinkingmachines/inkling-2-mini#inworld": {
     "effort": "none"
   },
+  "openrouter#thinkingmachines/inkling-2-mini#inworld/us": {
+    "effort": "none"
+  },
   "openrouter#thinkingmachines/inkling-2-mini#io-net/nvfp4": {
     "max_tokens": 2
   },
@@ -3509,6 +3546,7 @@
   },
   "openrouter#upstage/solar-pro-4-contributor#upstage": null,
   "openrouter#upstage/solar-pro4#kt": null,
+  "openrouter#upstage/solar-pro4#kt/mxfp4": null,
   "openrouter#upstage/solar-pro4#upstage": {
     "effort": "none"
   },
@@ -3999,6 +4037,7 @@
   "openrouter#z-ai/glm-5.3-flash#inference-net/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#inference-net/us": null,
   "openrouter#z-ai/glm-5.3-flash#inworld": null,
+  "openrouter#z-ai/glm-5.3-flash#inworld/us": null,
   "openrouter#z-ai/glm-5.3-flash#io-net/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#ionstream/nvfp4": null,
   "openrouter#z-ai/glm-5.3-flash#kt": null,
@@ -4029,6 +4068,7 @@
   "openrouter#z-ai/glm-5.3-flash#particle-ai/nvfp4/flex": null,
   "openrouter#z-ai/glm-5.3-flash#particle-ai/nvfp4/us": null,
   "openrouter#z-ai/glm-5.3-flash#pearl-research/fp4": null,
+  "openrouter#z-ai/glm-5.3-flash#perplexity": null,
   "openrouter#z-ai/glm-5.3-flash#phala/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#phala/nvfp4": null,
   "openrouter#z-ai/glm-5.3-flash#primeintellect": null,
@@ -4060,6 +4100,7 @@
   "openrouter#z-ai/glm-5.3-prime#alibaba": {
     "max_tokens": 1
   },
+  "openrouter#z-ai/glm-5.3:tee#tinfoil/nvfp4": null,
   "openrouter#z-ai/glm-5.4#alibaba": null,
   "openrouter#z-ai/glm-5.4#amazon-bedrock/global": null,
   "openrouter#z-ai/glm-5.4#amazon-bedrock/us": null,

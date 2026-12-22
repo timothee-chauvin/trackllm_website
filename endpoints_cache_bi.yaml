@@ -590,6 +590,12 @@ too_expensive:
   - 0.3
   - 1.2
 - api: openrouter
+  model: meta/muse-glimmer-1.5
+  provider: inworld/us
+  cost:
+  - 0.3
+  - 1.2
+- api: openrouter
   model: meta/muse-spark-1.1
   provider: meta
   cost:
@@ -757,6 +763,12 @@ too_expensive:
   cost:
   - 1.87
   - 18.0
+- api: openrouter
+  model: moonshotai/kimi-k3
+  provider: kt/nvfp4
+  cost:
+  - 2.0
+  - 15.0
 - api: openrouter
   model: moonshotai/kimi-k3
   provider: modal/mxfp4
@@ -1551,6 +1563,30 @@ bad_temperature:
   - 4.0
   - 20.0
 - api: openrouter
+  model: anthropic/claude-opus-5.6
+  provider: anthropic
+  cost:
+  - 4.0
+  - 20.0
+- api: openrouter
+  model: anthropic/claude-opus-5.6
+  provider: azure/global
+  cost:
+  - 4.0
+  - 20.0
+- api: openrouter
+  model: anthropic/claude-opus-5.6
+  provider: claude-on-aws
+  cost:
+  - 4.0
+  - 20.0
+- api: openrouter
+  model: anthropic/claude-opus-5.6
+  provider: google-vertex/global
+  cost:
+  - 4.0
+  - 20.0
+- api: openrouter
   model: anthropic/claude-sonnet-5
   provider: amazon-bedrock/global
   cost:
@@ -1606,6 +1642,36 @@ bad_temperature:
   - 10.0
 - api: openrouter
   model: anthropic/claude-sonnet-5.5
+  provider: google-vertex/global
+  cost:
+  - 2.0
+  - 10.0
+- api: openrouter
+  model: anthropic/claude-sonnet-5.6
+  provider: amazon-bedrock
+  cost:
+  - 2.0
+  - 10.0
+- api: openrouter
+  model: anthropic/claude-sonnet-5.6
+  provider: anthropic
+  cost:
+  - 2.0
+  - 10.0
+- api: openrouter
+  model: anthropic/claude-sonnet-5.6
+  provider: azure/global
+  cost:
+  - 2.0
+  - 10.0
+- api: openrouter
+  model: anthropic/claude-sonnet-5.6
+  provider: claude-on-aws
+  cost:
+  - 2.0
+  - 10.0
+- api: openrouter
+  model: anthropic/claude-sonnet-5.6
   provider: google-vertex/global
   cost:
   - 2.0
@@ -1778,6 +1844,12 @@ bad_temperature:
   cost:
   - 1.0
   - 5.05
+- api: openrouter
+  model: moonshotai/kimi-k3.1-pro:tee
+  provider: tinfoil
+  cost:
+  - 4.0
+  - 20.0
 - api: openrouter
   model: openai/gpt-5
   provider: azure
@@ -2667,11 +2739,23 @@ bad_temperature:
   - 0.04
   - 0.0
 - api: openrouter
+  model: subquadratic/subq-savant-1.5
+  provider: subquadratic
+  cost:
+  - 0.05
+  - 0.25
+- api: openrouter
   model: thinkingmachines/inkling-2-small:tee
   provider: tinfoil
   cost:
   - 0.3
   - 1.0
+- api: openrouter
+  model: z-ai/glm-5.3:tee
+  provider: tinfoil/nvfp4
+  cost:
+  - 1.8
+  - 5.75
 unprobeable:
 - api: openrouter
   model: amazon/ergo-1.0:batch
@@ -3976,7 +4060,7 @@ failure_streaks:
     last_error: '{"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model
       not found\",\"type\":\"not_found\",\"param\":null}}\n","provider_name":"Together","is_byok":false}}'
   openrouter#qwen/qwen3.8-27b:tee#cohere:
-    count: 1
+    count: 2
     last_error: 'plain: 400 {"message":"Content moderation, which this request requires,
       is not available on the TEE tier because it sends request content outside the
       provider enclave. Choose an endpoint that doesn''t ...'
