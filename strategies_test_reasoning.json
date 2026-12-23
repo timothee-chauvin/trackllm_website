@@ -965,6 +965,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#anyscale/prime": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#anyscale/spot": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#baseten": {
     "effort": "none"
   },
@@ -1468,6 +1471,8 @@
   "openrouter#google/gemma-4-26b-a4b-it#dekallm/bf16": null,
   "openrouter#google/gemma-4-26b-a4b-it#google-vertex/global": null,
   "openrouter#google/gemma-4-26b-a4b-it#inferact-vllm/nvfp4": null,
+  "openrouter#google/gemma-4-26b-a4b-it#inference-net/fp8": null,
+  "openrouter#google/gemma-4-26b-a4b-it#inference-net/fp8/us": null,
   "openrouter#google/gemma-4-26b-a4b-it#inworld": null,
   "openrouter#google/gemma-4-26b-a4b-it#inworld/us": null,
   "openrouter#google/gemma-4-26b-a4b-it#io-net/bf16": null,
@@ -1491,6 +1496,7 @@
   "openrouter#google/gemma-4-26b-a4b-it:tee#chutes/fp4": {
     "max_tokens": 32
   },
+  "openrouter#google/gemma-4-26b-a4b-it:tee#cohere/bf16": null,
   "openrouter#google/gemma-4-31b-it#akashml/fp4": null,
   "openrouter#google/gemma-4-31b-it#amazon-bedrock/us-east-2": null,
   "openrouter#google/gemma-4-31b-it#cerebras/fp16": null,
@@ -1534,6 +1540,7 @@
   "openrouter#google/gemma-4-31b-it#venice/fp4": null,
   "openrouter#google/gemma-4-31b-it#wandb/bf16": null,
   "openrouter#google/gemma-4-31b-it:tee#chutes/fp4": null,
+  "openrouter#google/gemma-4-31b-it:tee#cohere/bf16": null,
   "openrouter#google/gemma-4-31b-it:tee#tinfoil": null,
   "openrouter#gryphe/mythomax-l2-13b#deepinfra/fp16": null,
   "openrouter#gryphe/mythomax-l2-13b#mancer/fp8": null,
@@ -2145,6 +2152,9 @@
   },
   "openrouter#moonshotai/kimi-k3.1-pro#sail-research/fp4": null,
   "openrouter#moonshotai/kimi-k3.1-pro#sail-research/fp4/us": null,
+  "openrouter#moonshotai/kimi-k3.1-pro#thinkingmachines/fp4": {
+    "effort": "none"
+  },
   "openrouter#moonshotai/kimi-k3.1-pro#wafer/us": {
     "effort": "none"
   },
@@ -3005,6 +3015,12 @@
   "openrouter#qwen/qwen3.6-35b-a3b#dekallm": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen3.6-35b-a3b#inference-net/fp8": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen3.6-35b-a3b#inference-net/fp8/us": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen3.6-35b-a3b#io-net/fp8": null,
   "openrouter#qwen/qwen3.6-35b-a3b#parasail/fp8": null,
   "openrouter#qwen/qwen3.6-35b-a3b#phala": null,
@@ -3168,6 +3184,9 @@
   "openrouter#qwen/qwen3.8-27b:tee#chutes/fp8": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen3.8-27b:tee#cohere/bf16": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen3.8-flash#alibaba": {
     "effort": "none"
   },
@@ -3242,6 +3261,9 @@
     "effort": "none"
   },
   "openrouter#qwen/qwen4-35b-a3b:tee#chutes/fp4": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b:tee#cohere/fp8": {
     "effort": "none"
   },
   "openrouter#qwen/qwen4-max#alibaba": {
@@ -3451,6 +3473,12 @@
   "openrouter#thinkingmachines/inkling-2-mini#inferact-vllm/openrouter": {
     "max_tokens": 2
   },
+  "openrouter#thinkingmachines/inkling-2-mini#inference-net/nvfp4": {
+    "effort": "none"
+  },
+  "openrouter#thinkingmachines/inkling-2-mini#inference-net/nvfp4/us": {
+    "effort": "none"
+  },
   "openrouter#thinkingmachines/inkling-2-mini#inworld": {
     "effort": "none"
   },
@@ -3619,6 +3647,9 @@
   "openrouter#xiaomi/mimo-v2.6-flash#inference-net/fp8": {
     "effort": "none"
   },
+  "openrouter#xiaomi/mimo-v2.6-flash#inworld": {
+    "effort": "none"
+  },
   "openrouter#xiaomi/mimo-v2.6-flash#io-net/fp8": {
     "effort": "none"
   },
@@ -3651,6 +3682,9 @@
     "effort": "none"
   },
   "openrouter#xiaomi/mimo-v2.6-pro#gmicloud/bf16": {
+    "effort": "none"
+  },
+  "openrouter#xiaomi/mimo-v2.6-pro#inworld": {
     "effort": "none"
   },
   "openrouter#xiaomi/mimo-v2.6-pro#novita/fp8": {
@@ -4041,6 +4075,7 @@
   "openrouter#z-ai/glm-5.3-flash#io-net/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#ionstream/nvfp4": null,
   "openrouter#z-ai/glm-5.3-flash#kt": null,
+  "openrouter#z-ai/glm-5.3-flash#kt/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#makora": null,
   "openrouter#z-ai/glm-5.3-flash#makora/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#mistral": null,

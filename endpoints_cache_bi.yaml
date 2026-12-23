@@ -2798,6 +2798,14 @@ unprobeable:
   reason: batch
   detail: null
 - api: openrouter
+  model: anthropic/claude-opus-5.6:batch
+  provider: anthropic
+  cost:
+  - 2.0
+  - 10.0
+  reason: batch
+  detail: null
+- api: openrouter
   model: anthropic/claude-opus-5:batch
   provider: anthropic
   cost:
@@ -2807,6 +2815,14 @@ unprobeable:
   detail: null
 - api: openrouter
   model: anthropic/claude-sonnet-5.5:batch
+  provider: anthropic
+  cost:
+  - 1.0
+  - 5.0
+  reason: batch
+  detail: null
+- api: openrouter
+  model: anthropic/claude-sonnet-5.6:batch
   provider: anthropic
   cost:
   - 1.0
@@ -3269,6 +3285,14 @@ unprobeable:
   detail: null
 - api: openrouter
   model: google/gemini-nano-banana-2.1:batch
+  provider: google-ai-studio
+  cost:
+  - 0.75
+  - 3.75
+  reason: batch
+  detail: null
+- api: openrouter
+  model: google/gemini-nano-banana-3:batch
   provider: google-ai-studio
   cost:
   - 0.75
@@ -4055,6 +4079,10 @@ failure_streaks:
     last_error: 'plain: 404 {"message":"0 endpoints out of 1 requested are available
       matching your guardrail restrictions and data policy. We removed them for the
       following reasons (an endpoint may have matched multip...'
+  openrouter#google/gemma-4-31b-it#inference-net/fp8/us:
+    count: 1
+    last_error: 'plain: 404 {"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Invalid
+      model provided. View supported models at https://inference.net/models.\",\"type\":\"mode...'
   openrouter#openai/gpt-oss-120b#together:
     count: 1
     last_error: '{"message":"Provider returned error","code":404,"metadata":{"raw":"{\"error\":{\"message\":\"Model
