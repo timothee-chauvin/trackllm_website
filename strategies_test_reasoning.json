@@ -953,7 +953,13 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017#wafer/us": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017:tee#confidential-ai/fp8": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1017:tee#near-ai": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#alchemy/fp8": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#alibaba": {
@@ -1011,6 +1017,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#doubleword/fp8": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#doubleword/fp8/eu": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#doubleword/fp8/us": {
@@ -1179,6 +1188,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214:tee#chutes/fp8": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214:tee#confidential-ai/fp8": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214:tee#tinfoil": {
@@ -2301,6 +2313,9 @@
   "openrouter#nvidia/nemotron-3.5-super-vl#together": {
     "effort": "none"
   },
+  "openrouter#nvidia/nemotron-3.5-super-vl#together/us": {
+    "effort": "none"
+  },
   "openrouter#nvidia/nemotron-3.5-super-vl#venice/fp4": {
     "effort": "none"
   },
@@ -3221,6 +3236,9 @@
   "openrouter#qwen/qwen4-35b-a3b#deepinfra/fp4": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen4-35b-a3b#dekallm": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen4-35b-a3b#featherless/bf16": {
     "effort": "none"
   },
@@ -3379,6 +3397,9 @@
   "openrouter#tencent/hy4#together": {
     "effort": "none"
   },
+  "openrouter#tencent/hy4#venice/fp4": {
+    "effort": "none"
+  },
   "openrouter#tencent/hy4-flash#deepinfra/fp4": {
     "effort": "none"
   },
@@ -3436,6 +3457,12 @@
     "effort": "none"
   },
   "openrouter#tencent/hy4-preview#venice/fp4": {
+    "effort": "none"
+  },
+  "openrouter#tencent/hy4.1-flash#deepinfra/fp4": {
+    "effort": "none"
+  },
+  "openrouter#tencent/hy4.1-flash#tencent/fp8": {
     "effort": "none"
   },
   "openrouter#thedrummer/cydonia-24b-v4.1#parasail/bf16": null,
@@ -3650,6 +3677,9 @@
   "openrouter#xiaomi/mimo-v2.6-flash#inworld": {
     "effort": "none"
   },
+  "openrouter#xiaomi/mimo-v2.6-flash#inworld/us": {
+    "effort": "none"
+  },
   "openrouter#xiaomi/mimo-v2.6-flash#io-net/fp8": {
     "effort": "none"
   },
@@ -3685,6 +3715,9 @@
     "effort": "none"
   },
   "openrouter#xiaomi/mimo-v2.6-pro#inworld": {
+    "effort": "none"
+  },
+  "openrouter#xiaomi/mimo-v2.6-pro#inworld/us": {
     "effort": "none"
   },
   "openrouter#xiaomi/mimo-v2.6-pro#novita/fp8": {
@@ -4148,9 +4181,14 @@
   "openrouter#z-ai/glm-5.4#inferact-vllm": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm/mxfp8": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm/openrouter": null,
+  "openrouter#z-ai/glm-5.4#inference-net/fp8": null,
+  "openrouter#z-ai/glm-5.4#inference-net/fp8/us": null,
+  "openrouter#z-ai/glm-5.4#inworld/us": null,
   "openrouter#z-ai/glm-5.4#mistral/nvfp4": null,
   "openrouter#z-ai/glm-5.4#modal": null,
   "openrouter#z-ai/glm-5.4#nebius/fp8": null,
+  "openrouter#z-ai/glm-5.4#parasail/fp8": null,
+  "openrouter#z-ai/glm-5.4#primalabs/mxfp4": null,
   "openrouter#z-ai/glm-5.4#primeintellect": null,
   "openrouter#z-ai/glm-5.4#z-ai/fp8": null,
   "openrouter#z-ai/glm-5v-turbo#z-ai/fp8": null
