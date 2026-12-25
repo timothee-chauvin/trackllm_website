@@ -1052,6 +1052,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#fireworks/us/spot": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#friendli": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#hyperbolic/fp4": {
     "effort": "none"
   },
@@ -1735,6 +1738,9 @@
   "openrouter#meta/muse-glimmer-1.5#io-net/fp4": {
     "max_tokens": 4
   },
+  "openrouter#meta/muse-glimmer-1.5#primeintellect/fp4": {
+    "max_tokens": 4
+  },
   "openrouter#meta/muse-glimmer-30b#deepinfra/bf16": {
     "max_tokens": 4
   },
@@ -1874,6 +1880,9 @@
     "max_tokens": 1
   },
   "openrouter#minimax/minimax-m3.1-flash#inference-net/fp4/us": {
+    "max_tokens": 1
+  },
+  "openrouter#minimax/minimax-m3.1-flash#inworld": {
     "max_tokens": 1
   },
   "openrouter#minimax/minimax-m3.1-flash#makora/fp4": {
@@ -2145,6 +2154,9 @@
     "effort": "none"
   },
   "openrouter#moonshotai/kimi-k3.1-pro#morph/fp8": {
+    "effort": "none"
+  },
+  "openrouter#moonshotai/kimi-k3.1-pro#nex-agi/mxfp4": {
     "effort": "none"
   },
   "openrouter#moonshotai/kimi-k3.1-pro#ornn": {
@@ -4176,6 +4188,7 @@
   "openrouter#z-ai/glm-5.4#baseten/fp8": null,
   "openrouter#z-ai/glm-5.4#crusoe": null,
   "openrouter#z-ai/glm-5.4#crusoe/fp8": null,
+  "openrouter#z-ai/glm-5.4#deepinfra/fp4": null,
   "openrouter#z-ai/glm-5.4#friendli": null,
   "openrouter#z-ai/glm-5.4#friendli/zdr": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm": null,
@@ -4186,10 +4199,16 @@
   "openrouter#z-ai/glm-5.4#inworld/us": null,
   "openrouter#z-ai/glm-5.4#mistral/nvfp4": null,
   "openrouter#z-ai/glm-5.4#modal": null,
+  "openrouter#z-ai/glm-5.4#morph/fast": null,
+  "openrouter#z-ai/glm-5.4#morph/nvfp4": null,
   "openrouter#z-ai/glm-5.4#nebius/fp8": null,
+  "openrouter#z-ai/glm-5.4#nex-agi/mxfp8": null,
   "openrouter#z-ai/glm-5.4#parasail/fp8": null,
   "openrouter#z-ai/glm-5.4#primalabs/mxfp4": null,
   "openrouter#z-ai/glm-5.4#primeintellect": null,
+  "openrouter#z-ai/glm-5.4#thinkingmachines/fp4": null,
+  "openrouter#z-ai/glm-5.4#wafer/fp8": null,
+  "openrouter#z-ai/glm-5.4#wafer/us": null,
   "openrouter#z-ai/glm-5.4#z-ai/fp8": null,
   "openrouter#z-ai/glm-5v-turbo#z-ai/fp8": null
 }

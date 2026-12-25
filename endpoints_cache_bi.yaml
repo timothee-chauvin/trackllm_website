@@ -2781,6 +2781,12 @@ bad_temperature:
   - 0.3
   - 1.0
 - api: openrouter
+  model: z-ai/glm-5.3-flash
+  provider: open-inference/fp4
+  cost:
+  - 0.1
+  - 0.5
+- api: openrouter
   model: z-ai/glm-5.3:tee
   provider: tinfoil/nvfp4
   cost:
@@ -4105,12 +4111,12 @@ unprobeable:
   detail: null
 failure_streaks:
   openrouter#deepseek/deepseek-v3.2#baidu/fp8:
-    count: 1
+    count: 2
     last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v3.2
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use your own limit...'
   openrouter#deepseek/deepseek-v4-flash#baidu/fp8:
-    count: 1
+    count: 2
     last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4-flash
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use your own l...'
@@ -4137,13 +4143,18 @@ failure_streaks:
     last_error: 'plain: 429 {"message":"Provider returned error","code":429,"metadata":{"raw":"qwen/qwen3.8-flash-next
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use yo...'
-  openrouter#z-ai/glm-5.1#baidu/fp8:
+  openrouter#upstage/solar-pro-4-contributor#upstage:
     count: 1
+    last_error: '{"message":"0 endpoints out of 1 requested are available matching
+      your guardrail restrictions and data policy. We removed them for the following
+      reasons (an endpoint may have matched multiple reasons)...'
+  openrouter#z-ai/glm-5.1#baidu/fp8:
+    count: 2
     last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.1
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use your own limits: https:/...'
   openrouter#z-ai/glm-5.2#baidu/fp8:
-    count: 1
+    count: 2
     last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.2
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use your own limits: https:/...'
