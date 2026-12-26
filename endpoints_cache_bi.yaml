@@ -1707,11 +1707,23 @@ bad_temperature:
   - 0.3
   - 1.2
 - api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1017
+  provider: ornn
+  cost:
+  - 0.05
+  - 0.28
+- api: openrouter
   model: deepseek/deepseek-v4.1-flash-1017:tee
   provider: near-ai
   cost:
   - 0.3
   - 1.2
+- api: openrouter
+  model: deepseek/deepseek-v4.1-flash-1214
+  provider: ornn/fp8
+  cost:
+  - 0.02
+  - 0.22
 - api: openrouter
   model: deepseek/deepseek-v4.1-flash-1214:tee
   provider: tinfoil
@@ -2715,6 +2727,18 @@ bad_temperature:
   - 5.0
   - 30.0
 - api: openrouter
+  model: qwen/qwen3.8-27b
+  provider: ornn
+  cost:
+  - 0.1
+  - 1.45
+- api: openrouter
+  model: qwen/qwen4-35b-a3b
+  provider: ornn
+  cost:
+  - 0.03
+  - 0.19
+- api: openrouter
   model: reflection/beam-1.0-501b-a23b
   provider: reflection
   cost:
@@ -2781,6 +2805,12 @@ bad_temperature:
   - 0.3
   - 1.0
 - api: openrouter
+  model: z-ai/glm-5.3
+  provider: ornn
+  cost:
+  - 0.32
+  - 1.4
+- api: openrouter
   model: z-ai/glm-5.3-flash
   provider: open-inference/fp4
   cost:
@@ -2792,6 +2822,12 @@ bad_temperature:
   cost:
   - 1.8
   - 5.75
+- api: openrouter
+  model: z-ai/glm-5.4
+  provider: ornn
+  cost:
+  - 1.0
+  - 3.5
 unprobeable:
 - api: openrouter
   model: amazon/ergo-1.0:batch
@@ -2881,6 +2917,26 @@ unprobeable:
   - 0.15
   reason: flaky
   detail: 'cached: hidden reasoning'
+- api: openrouter
+  model: deepseek/deepseek-v3.2
+  provider: baidu/fp8
+  cost:
+  - 0.28
+  - 0.42
+  reason: flaky
+  detail: '{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v3.2
+    is temporarily rate-limited upstream. Please retry shortly, or add your own provider
+    key to use your own limit...'
+- api: openrouter
+  model: deepseek/deepseek-v4-flash
+  provider: baidu/fp8
+  cost:
+  - 0.14
+  - 0.28
+  reason: flaky
+  detail: '{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4-flash
+    is temporarily rate-limited upstream. Please retry shortly, or add your own provider
+    key to use your own l...'
 - api: openrouter
   model: deepseek/deepseek-v4-flash-0731:batch
   provider: deepinfra/fp8
@@ -4042,6 +4098,26 @@ unprobeable:
   reason: batch
   detail: null
 - api: openrouter
+  model: z-ai/glm-5.1
+  provider: baidu/fp8
+  cost:
+  - 1.4
+  - 4.4
+  reason: flaky
+  detail: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.1
+    is temporarily rate-limited upstream. Please retry shortly, or add your own provider
+    key to use your own limits: https:/...'
+- api: openrouter
+  model: z-ai/glm-5.2
+  provider: baidu/fp8
+  cost:
+  - 1.4
+  - 4.4
+  reason: flaky
+  detail: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.2
+    is temporarily rate-limited upstream. Please retry shortly, or add your own provider
+    key to use your own limits: https:/...'
+- api: openrouter
   model: z-ai/glm-5.3
   provider: mistral/contributor
   cost:
@@ -4110,16 +4186,6 @@ unprobeable:
   reason: batch
   detail: null
 failure_streaks:
-  openrouter#deepseek/deepseek-v3.2#baidu/fp8:
-    count: 2
-    last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v3.2
-      is temporarily rate-limited upstream. Please retry shortly, or add your own
-      provider key to use your own limit...'
-  openrouter#deepseek/deepseek-v4-flash#baidu/fp8:
-    count: 2
-    last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"deepseek/deepseek-v4-flash
-      is temporarily rate-limited upstream. Please retry shortly, or add your own
-      provider key to use your own l...'
   openrouter#deepseek/deepseek-v4.1-flash-1017#deepseek:
     count: 2
     last_error: 'plain: 404 {"message":"0 endpoints out of 1 requested are available
@@ -4144,17 +4210,7 @@ failure_streaks:
       is temporarily rate-limited upstream. Please retry shortly, or add your own
       provider key to use yo...'
   openrouter#upstage/solar-pro-4-contributor#upstage:
-    count: 1
+    count: 2
     last_error: '{"message":"0 endpoints out of 1 requested are available matching
       your guardrail restrictions and data policy. We removed them for the following
       reasons (an endpoint may have matched multiple reasons)...'
-  openrouter#z-ai/glm-5.1#baidu/fp8:
-    count: 2
-    last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.1
-      is temporarily rate-limited upstream. Please retry shortly, or add your own
-      provider key to use your own limits: https:/...'
-  openrouter#z-ai/glm-5.2#baidu/fp8:
-    count: 2
-    last_error: '{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.2
-      is temporarily rate-limited upstream. Please retry shortly, or add your own
-      provider key to use your own limits: https:/...'

@@ -249,6 +249,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4-flash#open-inference/fp8": null,
+  "openrouter#deepseek/deepseek-v4-flash#ornn": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4-flash#parasail/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash#phala": null,
   "openrouter#deepseek/deepseek-v4-flash#relace/fp4": {
@@ -399,6 +402,9 @@
   "openrouter#deepseek/deepseek-v4-pro#alibaba/fp8/us-east-1": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4-pro#alibaba/us-east-1": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4-pro#atlas-cloud/fp4": {
     "effort": "none"
   },
@@ -423,6 +429,9 @@
   "openrouter#deepseek/deepseek-v4-pro#nebius/fp8": null,
   "openrouter#deepseek/deepseek-v4-pro#nextbit/fp8": null,
   "openrouter#deepseek/deepseek-v4-pro#novita/fp8": null,
+  "openrouter#deepseek/deepseek-v4-pro#ornn": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4-pro#parasail/fp8": null,
   "openrouter#deepseek/deepseek-v4-pro#reka": null,
   "openrouter#deepseek/deepseek-v4-pro#relace/fp4": {
@@ -461,6 +470,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4-pro-0813#novita/fp8": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4-pro-0813#ornn": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4-pro-0813#parasail/fast": {
@@ -613,6 +625,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash#open-inference/fp4": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash#ornn": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash#parasail/fast": {
     "effort": "none"
   },
@@ -644,6 +659,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash#relace/fp4": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash#relace/fp8": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash#relace/prime": {
@@ -851,6 +869,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1017#open-inference/fp4": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#ornn": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#parasail/fp8": {
     "effort": "none"
   },
@@ -903,6 +924,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#relace/fp4": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1017#relace/fp8": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1017#relace/prime": {
@@ -974,6 +998,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#anyscale/spot": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#baidu": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#baseten": {
     "effort": "none"
   },
@@ -990,6 +1017,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#cohere/fp8": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#confidential-ai/fp8": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#coreweave/fp8": {
@@ -1115,6 +1145,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#nex-agi": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#ornn/fp8": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#parasail/fp8": {
     "effort": "none"
   },
@@ -1146,6 +1179,9 @@
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#relace/fp4": {
+    "effort": "none"
+  },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#relace/fp8": {
     "effort": "none"
   },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#relace/prime": {
@@ -1735,6 +1771,7 @@
     "skip": "hidden reasoning"
   },
   "openrouter#meta-llama/llama-guard-4-12b#together": null,
+  "openrouter#meta/muse-glimmer-1.5#inworld/us": null,
   "openrouter#meta/muse-glimmer-1.5#io-net/fp4": {
     "max_tokens": 4
   },
@@ -2182,6 +2219,7 @@
   "openrouter#moonshotai/kimi-k3.1-pro#wafer/us": {
     "effort": "none"
   },
+  "openrouter#moonshotai/kimi-k3.2-flash#moonshotai": null,
   "openrouter#morph/morph-v3-fast#morph": null,
   "openrouter#morph/morph-v3-fast#morph/fp8": null,
   "openrouter#morph/morph-v3-large#morph": null,
@@ -3157,6 +3195,9 @@
   "openrouter#qwen/qwen3.8-27b#novita": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen3.8-27b#ornn": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen3.8-27b#parasail/fp8": {
     "effort": "none"
   },
@@ -3275,6 +3316,9 @@
   "openrouter#qwen/qwen4-35b-a3b#nextbit/fp4": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen4-35b-a3b#ornn": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen4-35b-a3b#pearl-research/fp8": {
     "effort": "none"
   },
@@ -3288,6 +3332,9 @@
     "effort": "none"
   },
   "openrouter#qwen/qwen4-35b-a3b#venice/fp8": {
+    "effort": "none"
+  },
+  "openrouter#qwen/qwen4-35b-a3b#wafer/fp8": {
     "effort": "none"
   },
   "openrouter#qwen/qwen4-35b-a3b:tee#chutes/fp4": {
@@ -3471,10 +3518,16 @@
   "openrouter#tencent/hy4-preview#venice/fp4": {
     "effort": "none"
   },
+  "openrouter#tencent/hy4.1-flash#chutes/int4": {
+    "effort": "none"
+  },
   "openrouter#tencent/hy4.1-flash#deepinfra/fp4": {
     "effort": "none"
   },
   "openrouter#tencent/hy4.1-flash#tencent/fp8": {
+    "effort": "none"
+  },
+  "openrouter#tencent/hy4.1-flash:tee#chutes/int4": {
     "effort": "none"
   },
   "openrouter#thedrummer/cydonia-24b-v4.1#parasail/bf16": null,
@@ -3858,6 +3911,9 @@
   "openrouter#z-ai/glm-5.2#alibaba/fp8/us-east-1": {
     "effort": "none"
   },
+  "openrouter#z-ai/glm-5.2#alibaba/us-east-1": {
+    "effort": "none"
+  },
   "openrouter#z-ai/glm-5.2#ambient/fp8": null,
   "openrouter#z-ai/glm-5.2#atlas-cloud/fp8": null,
   "openrouter#z-ai/glm-5.2#baidu/fast": {
@@ -3952,6 +4008,9 @@
     "effort": "none"
   },
   "openrouter#z-ai/glm-5.2#novita/fp8": null,
+  "openrouter#z-ai/glm-5.2#ornn/fp8": {
+    "effort": "none"
+  },
   "openrouter#z-ai/glm-5.2#parasail/fp4": null,
   "openrouter#z-ai/glm-5.2#phala": null,
   "openrouter#z-ai/glm-5.2#phala/fp8": {
@@ -4052,6 +4111,7 @@
   "openrouter#z-ai/glm-5.3#nebius/fp4": null,
   "openrouter#z-ai/glm-5.3#nex-agi/fp8": null,
   "openrouter#z-ai/glm-5.3#novita/fp8": null,
+  "openrouter#z-ai/glm-5.3#ornn": null,
   "openrouter#z-ai/glm-5.3#parasail/fast": null,
   "openrouter#z-ai/glm-5.3#parasail/fp4": null,
   "openrouter#z-ai/glm-5.3#parasail/fp8": {
@@ -4194,6 +4254,8 @@
   "openrouter#z-ai/glm-5.4#inferact-vllm": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm/mxfp8": null,
   "openrouter#z-ai/glm-5.4#inferact-vllm/openrouter": null,
+  "openrouter#z-ai/glm-5.4#inference-net/fp4": null,
+  "openrouter#z-ai/glm-5.4#inference-net/fp4/us": null,
   "openrouter#z-ai/glm-5.4#inference-net/fp8": null,
   "openrouter#z-ai/glm-5.4#inference-net/fp8/us": null,
   "openrouter#z-ai/glm-5.4#inworld/us": null,
@@ -4203,9 +4265,11 @@
   "openrouter#z-ai/glm-5.4#morph/nvfp4": null,
   "openrouter#z-ai/glm-5.4#nebius/fp8": null,
   "openrouter#z-ai/glm-5.4#nex-agi/mxfp8": null,
+  "openrouter#z-ai/glm-5.4#ornn": null,
   "openrouter#z-ai/glm-5.4#parasail/fp8": null,
   "openrouter#z-ai/glm-5.4#primalabs/mxfp4": null,
   "openrouter#z-ai/glm-5.4#primeintellect": null,
+  "openrouter#z-ai/glm-5.4#river": null,
   "openrouter#z-ai/glm-5.4#thinkingmachines/fp4": null,
   "openrouter#z-ai/glm-5.4#wafer/fp8": null,
   "openrouter#z-ai/glm-5.4#wafer/us": null,
