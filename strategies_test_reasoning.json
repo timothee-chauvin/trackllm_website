@@ -188,6 +188,7 @@
   "openrouter#deepseek/deepseek-v3.2#alibaba/fp8": null,
   "openrouter#deepseek/deepseek-v3.2#atlas-cloud/fp8": null,
   "openrouter#deepseek/deepseek-v3.2#baidu/fp8": null,
+  "openrouter#deepseek/deepseek-v3.2#chutes/fp8": null,
   "openrouter#deepseek/deepseek-v3.2#deepinfra/fp4": null,
   "openrouter#deepseek/deepseek-v3.2#digitalocean": null,
   "openrouter#deepseek/deepseek-v3.2#featherless/fp8": null,
@@ -205,6 +206,7 @@
   "openrouter#deepseek/deepseek-v3.2-exp#atlas-cloud/fp8": null,
   "openrouter#deepseek/deepseek-v3.2-exp#novita/fp8": null,
   "openrouter#deepseek/deepseek-v3.2-exp#siliconflow/fp8": null,
+  "openrouter#deepseek/deepseek-v3.2:tee#chutes/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash#akashml/fp8": null,
   "openrouter#deepseek/deepseek-v4-flash#alibaba": null,
   "openrouter#deepseek/deepseek-v4-flash#alibaba/fp8": null,
@@ -423,6 +425,7 @@
   "openrouter#deepseek/deepseek-v4-pro#digitalocean": null,
   "openrouter#deepseek/deepseek-v4-pro#fireworks": null,
   "openrouter#deepseek/deepseek-v4-pro#gmicloud/fp8": null,
+  "openrouter#deepseek/deepseek-v4-pro#inworld": null,
   "openrouter#deepseek/deepseek-v4-pro#ionstream/fp4": {
     "effort": "none"
   },
@@ -1016,6 +1019,9 @@
   "openrouter#deepseek/deepseek-v4.1-flash-1214#cloudflare": {
     "effort": "none"
   },
+  "openrouter#deepseek/deepseek-v4.1-flash-1214#cloudflare/fp8": {
+    "effort": "none"
+  },
   "openrouter#deepseek/deepseek-v4.1-flash-1214#cohere/fp8": {
     "effort": "none"
   },
@@ -1481,6 +1487,9 @@
   },
   "openrouter#google/gemini-4-hydrogen#google-ai-studio/flex": null,
   "openrouter#google/gemini-helium#google-ai-studio/flex": null,
+  "openrouter#google/gemini-nano-banana-2.1#google-ai-studio": {
+    "max_tokens": 1
+  },
   "openrouter#google/gemini-nano-banana-2.1#google-vertex/global": {
     "max_tokens": 4
   },
@@ -1778,6 +1787,9 @@
   "openrouter#meta/muse-glimmer-1.5#primeintellect/fp4": {
     "max_tokens": 4
   },
+  "openrouter#meta/muse-glimmer-1.5:tee#chutes/fp4": {
+    "max_tokens": 4
+  },
   "openrouter#meta/muse-glimmer-30b#deepinfra/bf16": {
     "max_tokens": 4
   },
@@ -2017,6 +2029,7 @@
   "openrouter#mistralai/mistral-medium-3.1#mistral": null,
   "openrouter#mistralai/mistral-medium-3.1#mistral/eu": null,
   "openrouter#mistralai/mistral-medium-3.1#mistral/zdr": null,
+  "openrouter#mistralai/mistral-nemo#chutes/fp8": null,
   "openrouter#mistralai/mistral-nemo#deepinfra/fp8": null,
   "openrouter#mistralai/mistral-nemo#deepinfra/fp8/flex": null,
   "openrouter#mistralai/mistral-nemo#dekallm/fp8": null,
@@ -2029,6 +2042,7 @@
   "openrouter#mistralai/mistral-nemo#parasail/fp8": {
     "skip": "hidden reasoning"
   },
+  "openrouter#mistralai/mistral-nemo:tee#chutes/fp8": null,
   "openrouter#mistralai/mistral-saba#mistral": null,
   "openrouter#mistralai/mistral-saba#mistral/eu": null,
   "openrouter#mistralai/mistral-saba#mistral/zdr": null,
@@ -2197,6 +2211,9 @@
     "effort": "none"
   },
   "openrouter#moonshotai/kimi-k3.1-pro#ornn": {
+    "effort": "none"
+  },
+  "openrouter#moonshotai/kimi-k3.1-pro#ornn/mxfp4": {
     "effort": "none"
   },
   "openrouter#moonshotai/kimi-k3.1-pro#pareto-inference/mxfp4": {
@@ -2581,6 +2598,7 @@
   "openrouter#openai/gpt-oss-120b#cerebras/fp16": {
     "max_tokens": 4
   },
+  "openrouter#openai/gpt-oss-120b#chutes/mxfp4": null,
   "openrouter#openai/gpt-oss-120b#coreweave/fp4": {
     "max_tokens": 4
   },
@@ -2631,6 +2649,7 @@
   "openrouter#openai/gpt-oss-120b#wandb/fp4": {
     "max_tokens": 4
   },
+  "openrouter#openai/gpt-oss-120b:tee#chutes/mxfp4": null,
   "openrouter#openai/gpt-oss-20b#akashml/bf16": null,
   "openrouter#openai/gpt-oss-20b#akashml/fp4": null,
   "openrouter#openai/gpt-oss-20b#amazon-bedrock": {
@@ -2842,6 +2861,7 @@
   "openrouter#qwen/qwen3-30b-a3b-instruct-2507#alibaba": null,
   "openrouter#qwen/qwen3-30b-a3b-instruct-2507#alibaba/fp8": null,
   "openrouter#qwen/qwen3-30b-a3b-instruct-2507#atlas-cloud/fp8": null,
+  "openrouter#qwen/qwen3-30b-a3b-instruct-2507#chutes/fp4": null,
   "openrouter#qwen/qwen3-30b-a3b-instruct-2507#coreweave/bf16": null,
   "openrouter#qwen/qwen3-30b-a3b-instruct-2507#dekallm": null,
   "openrouter#qwen/qwen3-30b-a3b-instruct-2507#nebius/fp8": null,
@@ -2849,6 +2869,7 @@
   "openrouter#qwen/qwen3-30b-a3b-instruct-2507#siliconflow/fp8": null,
   "openrouter#qwen/qwen3-30b-a3b-instruct-2507#streamlake": null,
   "openrouter#qwen/qwen3-30b-a3b-instruct-2507#wandb/bf16": null,
+  "openrouter#qwen/qwen3-30b-a3b-instruct-2507:tee#chutes/fp4": null,
   "openrouter#qwen/qwen3-30b-a3b-thinking-2507#alibaba": null,
   "openrouter#qwen/qwen3-30b-a3b-thinking-2507#atlas-cloud/fp8": null,
   "openrouter#qwen/qwen3-32b#alibaba": null,
@@ -2892,11 +2913,13 @@
   "openrouter#qwen/qwen3-coder-flash#alibaba/fp8": null,
   "openrouter#qwen/qwen3-coder-next#alibaba": null,
   "openrouter#qwen/qwen3-coder-next#atlas-cloud/fp8": null,
+  "openrouter#qwen/qwen3-coder-next#chutes/fp4": null,
   "openrouter#qwen/qwen3-coder-next#ionstream/fp8": null,
   "openrouter#qwen/qwen3-coder-next#novita/fp8": null,
   "openrouter#qwen/qwen3-coder-next#parasail/bf16": null,
   "openrouter#qwen/qwen3-coder-next#primeintellect": null,
   "openrouter#qwen/qwen3-coder-next#streamlake": null,
+  "openrouter#qwen/qwen3-coder-next:tee#chutes/fp4": null,
   "openrouter#qwen/qwen3-coder-plus#alibaba": null,
   "openrouter#qwen/qwen3-coder-plus#alibaba/fp8": null,
   "openrouter#qwen/qwen3-max#alibaba": null,
@@ -2930,11 +2953,13 @@
   "openrouter#qwen/qwen3-vl-30b-a3b-instruct#alibaba": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-instruct#alibaba/fp8": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-instruct#atlas-cloud/fp8": null,
+  "openrouter#qwen/qwen3-vl-30b-a3b-instruct#chutes/fp4": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-instruct#darkbloom/fp4": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-instruct#deepinfra/fp8": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-instruct#novita/bf16": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-instruct#primeintellect": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-instruct#siliconflow/fp8": null,
+  "openrouter#qwen/qwen3-vl-30b-a3b-instruct:tee#chutes/fp4": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-thinking#alibaba": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-thinking#novita/fp16": null,
   "openrouter#qwen/qwen3-vl-30b-a3b-thinking#siliconflow/fp8": null,
@@ -3374,6 +3399,9 @@
     "max_tokens": 4
   },
   "openrouter#reflection/beam-1.0-501b-a23b#nebius/fp8": {
+    "max_tokens": 4
+  },
+  "openrouter#reflection/beam-1.0-501b-a23b#reflection": {
     "max_tokens": 4
   },
   "openrouter#reflection/beam-1.0-501b-a23b#together": {
@@ -4266,6 +4294,7 @@
   "openrouter#z-ai/glm-5.4#nebius/fp8": null,
   "openrouter#z-ai/glm-5.4#nex-agi/mxfp8": null,
   "openrouter#z-ai/glm-5.4#ornn": null,
+  "openrouter#z-ai/glm-5.4#ornn/fp8": null,
   "openrouter#z-ai/glm-5.4#parasail/fp8": null,
   "openrouter#z-ai/glm-5.4#primalabs/mxfp4": null,
   "openrouter#z-ai/glm-5.4#primeintellect": null,
