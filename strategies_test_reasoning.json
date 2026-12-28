@@ -3552,6 +3552,9 @@
   "openrouter#tencent/hy4.1-flash#deepinfra/fp4": {
     "effort": "none"
   },
+  "openrouter#tencent/hy4.1-flash#featherless/int4": {
+    "effort": "none"
+  },
   "openrouter#tencent/hy4.1-flash#tencent/fp8": {
     "effort": "none"
   },
@@ -4296,6 +4299,7 @@
   "openrouter#z-ai/glm-5.4#ornn": null,
   "openrouter#z-ai/glm-5.4#ornn/fp8": null,
   "openrouter#z-ai/glm-5.4#parasail/fp8": null,
+  "openrouter#z-ai/glm-5.4#pearl-research/fp8": null,
   "openrouter#z-ai/glm-5.4#primalabs/mxfp4": null,
   "openrouter#z-ai/glm-5.4#primeintellect": null,
   "openrouter#z-ai/glm-5.4#river": null,
