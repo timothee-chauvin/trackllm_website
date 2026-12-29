@@ -1784,6 +1784,9 @@
   "openrouter#meta/muse-glimmer-1.5#io-net/fp4": {
     "max_tokens": 4
   },
+  "openrouter#meta/muse-glimmer-1.5#nextbit/fp4": {
+    "max_tokens": 4
+  },
   "openrouter#meta/muse-glimmer-1.5#primeintellect/fp4": {
     "max_tokens": 4
   },
@@ -3187,6 +3190,9 @@
   "openrouter#qwen/qwen3.8-27b#dekallm": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen3.8-27b#doubleword/fp8": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen3.8-27b#gmicloud/bf16": {
     "effort": "none"
   },
@@ -3555,6 +3561,9 @@
   "openrouter#tencent/hy4.1-flash#featherless/int4": {
     "effort": "none"
   },
+  "openrouter#tencent/hy4.1-flash#siliconflow/fp8": {
+    "effort": "none"
+  },
   "openrouter#tencent/hy4.1-flash#tencent/fp8": {
     "effort": "none"
   },
@@ -3633,6 +3642,9 @@
     "max_tokens": 2
   },
   "openrouter#thinkingmachines/inkling-2-small#cloudflare": {
+    "max_tokens": 2
+  },
+  "openrouter#thinkingmachines/inkling-2-small#coreweave/nvfp4": {
     "max_tokens": 2
   },
   "openrouter#thinkingmachines/inkling-2-small#deepinfra/fp4": {
@@ -3985,6 +3997,9 @@
     "effort": "none"
   },
   "openrouter#z-ai/glm-5.2#digitalocean": null,
+  "openrouter#z-ai/glm-5.2#doubleword/fp8": {
+    "effort": "none"
+  },
   "openrouter#z-ai/glm-5.2#featherless": {
     "effort": "none"
   },
@@ -4229,6 +4244,7 @@
   "openrouter#z-ai/glm-5.3-flash#nextbit/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#novita/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#open-inference/fp4": null,
+  "openrouter#z-ai/glm-5.3-flash#ornn/fp8": null,
   "openrouter#z-ai/glm-5.3-flash#parasail/fast": null,
   "openrouter#z-ai/glm-5.3-flash#parasail/fp4": null,
   "openrouter#z-ai/glm-5.3-flash#parasail/fp8": null,
@@ -4301,7 +4317,9 @@
   "openrouter#z-ai/glm-5.4#parasail/fp8": null,
   "openrouter#z-ai/glm-5.4#pearl-research/fp8": null,
   "openrouter#z-ai/glm-5.4#primalabs/mxfp4": null,
+  "openrouter#z-ai/glm-5.4#primalabs/nvfp4": null,
   "openrouter#z-ai/glm-5.4#primeintellect": null,
+  "openrouter#z-ai/glm-5.4#reka": null,
   "openrouter#z-ai/glm-5.4#river": null,
   "openrouter#z-ai/glm-5.4#thinkingmachines/fp4": null,
   "openrouter#z-ai/glm-5.4#wafer/fp8": null,
