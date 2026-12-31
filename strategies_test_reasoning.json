@@ -2378,6 +2378,9 @@
   "openrouter#nvidia/nemotron-3.5-super-vl#deepinfra/fp4": {
     "effort": "none"
   },
+  "openrouter#nvidia/nemotron-3.5-super-vl#fireworks": {
+    "effort": "none"
+  },
   "openrouter#nvidia/nemotron-3.5-super-vl#io-net/nvfp4": {
     "effort": "none"
   },
@@ -3219,6 +3222,9 @@
   "openrouter#qwen/qwen3.8-27b#inworld": {
     "effort": "none"
   },
+  "openrouter#qwen/qwen3.8-27b#inworld/us": {
+    "effort": "none"
+  },
   "openrouter#qwen/qwen3.8-27b#io-net/fp8": {
     "effort": "none"
   },
@@ -3573,6 +3579,9 @@
     "effort": "none"
   },
   "openrouter#tencent/hy4.1-flash#deepinfra/fp4": {
+    "effort": "none"
+  },
+  "openrouter#tencent/hy4.1-flash#featherless/fp4": {
     "effort": "none"
   },
   "openrouter#tencent/hy4.1-flash#featherless/int4": {
@@ -4188,6 +4197,7 @@
   "openrouter#z-ai/glm-5.3#reka/fp8": null,
   "openrouter#z-ai/glm-5.3#relace": null,
   "openrouter#z-ai/glm-5.3#relace/fp4": null,
+  "openrouter#z-ai/glm-5.3#relace/fp4/us": null,
   "openrouter#z-ai/glm-5.3#river": null,
   "openrouter#z-ai/glm-5.3#sail-research/fp8": null,
   "openrouter#z-ai/glm-5.3#sail-research/us": null,
