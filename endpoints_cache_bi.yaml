@@ -139,6 +139,12 @@ liars:
   - 0.192
   - 15.0
 - api: openrouter
+  model: moonshotai/kimi-k3.1-pro
+  provider: morph/fp8
+  cost:
+  - 0.8
+  - 7.5
+- api: openrouter
   model: openai/gpt-oss-20b
   provider: primeintellect/fp4
   cost:
